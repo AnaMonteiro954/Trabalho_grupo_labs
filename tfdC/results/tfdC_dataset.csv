@@ -1,0 +1,40 @@
+Accession,Organismo,Grupo,Protein length,Identity (%),Query coverage (%),E-value
+P0A396,Cupriavidus pinatubonensis,Referência,255,100.0,100.0,
+WP_063495246,Paraburkholderia,Próximas,255,88.58,99.61,5.09512e-173
+WP_031358749,Caballeronia sordidicola,Próximas,255,88.19,99.61,3.12259e-168
+WP_395065505,Paraburkholderia silvatlantica,Próximas,255,86.61,99.61,4.16018e-165
+WP_238271646,Paraburkholderia,Próximas,255,85.04,99.61,3.49493e-162
+WP_032490062,Caballeronia,Próximas,255,83.46,99.61,8.78535e-159
+WP_458048714,Paraburkholderia strydomiana,Intermédias,255,79.37,98.82,2.23864e-142
+WP_011178393,Burkholderiaceae,Intermédias,253,59.76,97.25,3.28904e-114
+WP_015061606,Ralstonia pickettii,Intermédias,253,59.36,97.25,3.65362e-113
+WP_410480140,Pseudomonas sp. DCA-1,Intermédias,260,62.4,98.04,1.36048e-112
+WP_023842711,Burkholderia sp. M701,Intermédias,253,59.36,97.25,1.43487e-112
+WP_483735238,Cupriavidus sp. C2SS-8b,Intermédias,253,59.36,97.25,3.08667e-112
+WP_374063828,Cupriavidus sp. DF5525,Intermédias,260,61.6,98.04,1.13643e-111
+WP_088138667,Achromobacter xylosoxidans,Intermédias,260,61.6,98.04,2.05178e-111
+WP_011489353,Pseudomonadota,Intermédias,260,61.6,98.04,2.3914e-111
+WP_020206961,Cupriavidus sp. WS,Intermédias,260,62.0,98.04,3.54574e-111
+WP_268567934,Pandoraea sp. XJJ-1,Intermédias,260,61.6,98.04,3.87007e-111
+WP_268567936,Pandoraea sp. XJJ-1,Intermédias,260,61.6,98.04,4.0432e-111
+WP_012248463,Bordetella petrii,Intermédias,260,61.2,98.04,5.25727e-111
+WP_274147365,Pseudomonas putida,Intermédias,260,61.2,98.04,6.19486e-111
+WP_015061681,Burkholderiales,Intermédias,253,58.3,95.69,6.18896e-111
+WP_063599759,Pseudomonadota,Intermédias,260,61.6,98.04,1.43842e-110
+WP_011171698,Burkholderiales,Intermédias,253,58.17,97.25,1.42158e-110
+WP_031942826,Cupriavidus basilensis,Intermédias,253,58.17,97.25,5.46069e-110
+WP_196995890,Diaphorobacter sp. JS3051,Intermédias,260,60.4,98.04,1.06498e-109
+WP_032490141,Burkholderia cepacia,Intermédias,253,58.3,95.69,2.61054e-109
+WP_011255152,Burkholderiales,Intermédias,251,57.77,98.43,2.18572e-105
+WP_012250645,Bordetella petrii,Intermédias,251,57.37,98.43,9.56895e-105
+WP_172209404,Diaphorobacter sp. JS3050,Intermédias,251,55.78,98.43,2.77409e-101
+WP_257551677,Sphingopyxis sp. DBS4,Distantes,255,53.28,95.69,6.15452e-93
+WP_013040396,Sphingobium,Distantes,251,52.85,96.47,2.20254e-92
+WP_020997466,Sphingomonas sp. ERG5,Distantes,255,52.89,94.9,1.83864e-91
+WP_236036512,Rhizorhabdus histidinilytica,Distantes,293,51.65,94.9,9.5602e-90
+WP_121938853,Eilatimonas milleporae,Distantes,249,52.02,96.86,7.12051e-89
+WP_072598894,Sphingomonadales,Distantes,257,51.42,96.08,1.43943e-87
+WP_472697601,Parasphingorhabdus sp. W113,Distantes,250,48.58,96.08,2.37118e-87
+WP_223975749,Bradyrhizobium sp. RD5-C2,Distantes,249,47.97,96.47,6.20449e-83
+WP_464033317,Afipia dichlorophenoxyacetatis,Distantes,249,47.39,97.65,9.49548e-83
+WP_048664361,Vibrio,Distantes,251,45.75,96.08,1.09461e-82
