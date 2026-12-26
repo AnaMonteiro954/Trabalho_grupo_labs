@@ -1,0 +1,20 @@
+Accession,Organismo,Grupo,Protein length,Identity (%),Query coverage (%),E-value
+P27138,Cupriavidus pinatubonensis,Referência,598,100.0,100.0,
+WP_011178382,Burkholderiaceae,Próximas,598,100.0,100.0,0.0
+WP_125326241,Tabrizicola piscis,Próximas,586,75.47,97.49,0.0
+WP_409927952,Paracoccus sp. P2,Próximas,599,76.54,97.66,0.0
+WP_183832758,Aquamicrobium lusatiense,Próximas,599,76.37,97.66,0.0
+WP_298937241,uncultured Ruegeria sp.,Próximas,583,75.81,97.49,0.0
+WP_299775071,uncultured Tateyamaria sp.,Próximas,592,75.08,98.66,0.0
+WP_464044294,Afipia dichlorophenoxyacetatis,Intermédias,595,66.04,98.33,0.0
+WP_370234023,Henriciella,Intermédias,594,65.03,98.16,0.0
+WP_223975739,Bradyrhizobium sp. RD5-C2,Distantes,595,64.91,97.99,0.0
+WP_032490134,Burkholderiales,Distantes,586,62.48,96.99,0.0
+WP_031942828,Cupriavidus basilensis,Distantes,586,62.31,96.99,0.0
+WP_011171696,Achromobacter denitrificans,Distantes,585,62.48,96.99,0.0
+WP_023842709,Burkholderia sp. M701,Distantes,587,63.04,96.49,0.0
+WP_020997478,Sphingomonas sp. ERG5,Distantes,599,63.08,97.66,0.0
+WP_015061609,Ralstonia pickettii,Distantes,586,63.52,93.81,0.0
+WP_011178390,Burkholderiaceae,Distantes,586,63.52,93.81,0.0
+WP_062793167,Sphingomonadales,Distantes,599,63.25,97.66,0.0
+WP_198381321,Roseomonas sp. KE2513,Distantes,587,59.66,96.82,0.0
