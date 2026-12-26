@@ -1,0 +1,19 @@
+name: labs-tfd
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.14
+  - ipykernel
+  - jupyter
+  - biopython
+  - pandas
+  - matplotlib
+  - mafft
+  - muscle=5.3
+  - clustalo
+  - trimal
+  - iqtree=3.1.4
+  - pip
+  - pip:
+      - pymsaviz
