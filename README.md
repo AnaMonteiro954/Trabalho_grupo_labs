@@ -6,12 +6,12 @@ Trabalho prático de Laboratórios de Bioinformática, Mestrado em Bioinformáti
 
 A bactéria *Cupriavidus pinatubonensis* JMP134 degrada o herbicida 2,4-D com enzimas codificadas no plasmídeo pJP4 (NZ_AY365053). Este repositório reúne a análise de quatro genes da via:
 
-| Gene | Enzima | UniProt | Localização | Responsável |
-|---|---|---|---|---|
-| *tfdA* | 2,4-D/α-cetoglutarato dioxigenase | P10088 | fora dos clusters | PREENCHER |
-| *tfdB* | Clorofenol hidroxilase | P27138 | cluster I | PREENCHER |
-| *tfdC* | Clorocatecol 1,2-dioxigenase | P0A396 | cluster I | PREENCHER |
-| *tfdD* | Cloromuconato cicloisomerase | P05404 | cluster I | Ana Monteiro |
+| Gene | Enzima | UniProt | Localização |
+|---|---|---|---|
+| *tfdA* | 2,4-D/α-cetoglutarato dioxigenase | P10088 | fora dos clusters | 
+| *tfdB* | Clorofenol hidroxilase | P27138 | cluster I | 
+| *tfdC* | Clorocatecol 1,2-dioxigenase | P0A396 | cluster I | 
+| *tfdD* | Cloromuconato cicloisomerase | P05404 | cluster I | 
 
 ## Organização
 
@@ -25,7 +25,6 @@ git clone https://github.com/AnaMonteiro954/Trabalho_grupo_labs.git
 cd Trabalho_grupo_labs
 conda env create -f environment.yml
 conda activate labs-tfd
-jupyter lab
 ```
 
 Abrir o notebook do gene, na pasta onde está, e correr todas as células por ordem.
