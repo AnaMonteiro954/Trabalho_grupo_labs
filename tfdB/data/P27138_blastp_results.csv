@@ -1,0 +1,251 @@
+Accession,Description,Protein length,Identity (%),Query coverage (%),Alignment length,E-value,Bit score
+WP_011178382,"MULTISPECIES: 2,4-dichlorophenol 6-monooxygenase [Burkholderiaceae]",598,100.0,100.0,598,0.0,1232.62
+WP_125326241,FAD-dependent oxidoreductase [Tabrizicola piscis],586,75.47,97.49,583,0.0,950.658
+WP_409927952,FAD-dependent oxidoreductase [Paracoccus sp. P2],599,76.54,97.66,584,0.0,935.25
+WP_183832758,FAD-dependent oxidoreductase [Aquamicrobium lusatiense],599,76.37,97.66,584,0.0,915.99
+WP_298937241,FAD-dependent oxidoreductase [uncultured Ruegeria sp.],583,75.81,97.49,583,0.0,915.605
+WP_299775071,FAD-dependent oxidoreductase [uncultured Tateyamaria sp.],592,75.08,98.66,590,0.0,912.524
+WP_464044294,FAD-dependent oxidoreductase [Afipia dichlorophenoxyacetatis],595,66.04,98.33,589,0.0,797.349
+WP_370234023,MULTISPECIES: FAD-dependent oxidoreductase [Henriciella],594,65.03,98.16,589,0.0,786.563
+WP_223975739,FAD-dependent oxidoreductase [Bradyrhizobium sp. RD5-C2],595,64.91,97.99,587,0.0,781.556
+WP_032490134,MULTISPECIES: FAD-dependent oxidoreductase [Burkholderiales],586,62.48,96.99,581,0.0,753.821
+WP_031942828,FAD-dependent oxidoreductase [Cupriavidus basilensis],586,62.31,96.99,581,0.0,752.281
+WP_011171696,FAD-dependent oxidoreductase [Achromobacter denitrificans],585,62.48,96.99,581,0.0,751.51
+WP_023842709,FAD-dependent oxidoreductase [Burkholderia sp. M701],587,63.04,96.49,579,0.0,750.74
+WP_023842715,FAD-dependent oxidoreductase [Burkholderia sp. M701],586,62.69,96.66,579,0.0,745.347
+WP_020997478,FAD-dependent oxidoreductase [Sphingomonas sp. ERG5],599,63.08,97.66,585,0.0,744.191
+WP_015061609,FAD-dependent oxidoreductase [Ralstonia pickettii],586,63.52,93.81,562,0.0,741.88
+WP_011178390,MULTISPECIES: FAD-dependent oxidoreductase [Burkholderiaceae],586,63.52,93.81,562,0.0,741.11
+WP_062793167,MULTISPECIES: FAD-dependent oxidoreductase [Sphingomonadales],599,63.25,97.66,585,0.0,735.332
+WP_198381321,FAD-dependent oxidoreductase [Roseomonas sp. KE2513],587,59.66,96.82,580,0.0,735.332
+WP_043830139,FAD-dependent oxidoreductase [Muricoccus aerilatus],587,59.66,96.82,580,0.0,733.791
+WP_121938845,FAD-dependent oxidoreductase [Eilatimonas milleporae],631,64.31,96.82,580,0.0,732.635
+WP_322348296,FAD-dependent oxidoreductase [Marivirga arenosa],583,56.65,96.66,579,0.0,725.317
+WP_308357072,FAD-dependent oxidoreductase [Marivirga arenosa],583,56.48,96.66,579,0.0,725.317
+WP_325123149,FAD-dependent oxidoreductase [Marivirga sp.],583,57.27,96.49,578,0.0,723.776
+WP_269319825,FAD-dependent oxidoreductase [Sphingobium herbicidovorans],599,62.71,97.16,582,0.0,723.005
+WP_377056561,FAD-dependent oxidoreductase [Muricoccus vinaceus],587,58.86,96.82,581,0.0,722.235
+WP_330166408,FAD-dependent oxidoreductase [Rhizobium sp. C4],584,57.73,96.82,582,0.0,720.694
+WP_257551694,FAD-dependent oxidoreductase [Sphingopyxis sp. DBS4],599,62.37,97.16,582,0.0,720.694
+WP_328805465,FAD-dependent oxidoreductase [Rhizorhabdus histidinilytica],599,62.71,97.16,582,0.0,720.309
+WP_015061678,MULTISPECIES: FAD-dependent oxidoreductase [Burkholderiales],586,62.0,96.66,579,0.0,719.153
+WP_021245326,FAD-dependent oxidoreductase [Sphingobium wenxiniae],600,61.69,98.49,590,0.0,718.768
+WP_140882366,FAD-dependent oxidoreductase [Muricoccus nepalensis],588,59.14,96.82,580,0.0,717.613
+WP_308348733,FAD-dependent oxidoreductase [Marivirga salinarum],583,56.06,96.49,578,0.0,717.613
+WP_483735235,FAD-dependent oxidoreductase [Cupriavidus sp. C2SS-8b],586,63.75,93.48,560,0.0,715.687
+WP_216760066,FAD-dependent oxidoreductase [Rhizobium sp. WYJ-E13],584,57.56,96.82,582,0.0,714.916
+WP_344970564,FAD-dependent oxidoreductase [Salinactinospora qingdaonensis],603,60.55,96.49,578,0.0,714.916
+WP_126923831,FAD-dependent oxidoreductase [Rhizobium vallis],584,57.73,96.82,582,0.0,714.146
+WP_306159403,FAD-dependent oxidoreductase [Shinella oryzae],584,57.93,96.49,580,0.0,713.761
+WP_160871756,FAD-dependent oxidoreductase [Shinella sp. AETb1-6],584,57.59,96.49,580,0.0,713.761
+WP_247217925,FAD-dependent oxidoreductase [Shinella oryzae],584,57.59,96.49,580,0.0,712.605
+WP_424139244,FAD-dependent oxidoreductase [Roseomonas chloroacetimidivorans],587,58.79,96.82,580,0.0,711.835
+WP_306037211,FAD-dependent oxidoreductase [Shinella sumterensis],584,57.59,96.49,580,0.0,711.835
+WP_416067191,FAD-dependent oxidoreductase [Rhizobium sp. ZK1],584,57.39,96.82,582,0.0,711.449
+WP_134648401,FAD-dependent oxidoreductase [Shinella sumterensis],584,57.59,96.49,580,0.0,711.064
+WP_480855561,FAD-dependent oxidoreductase [Ruegeria sp. K11],585,57.8,96.99,583,0.0,710.294
+WP_440980901,FAD-dependent oxidoreductase [Shinella sumterensis],584,57.41,96.49,580,0.0,709.909
+WP_068332477,FAD-dependent oxidoreductase [Ruegeria profundi],585,57.98,96.99,583,0.0,709.523
+WP_480521937,FAD-dependent oxidoreductase [Ruegeria sp. AL1],585,57.8,96.99,583,0.0,709.138
+WP_203320186,FAD-dependent oxidoreductase [Shinella sp. PSBB067],584,57.56,96.82,582,0.0,709.138
+WP_475183540,FAD-dependent oxidoreductase [Ruegeria sp. AWH4_226],585,57.98,96.99,583,0.0,708.753
+WP_183726490,FAD-dependent oxidoreductase [Rhizobium sp. BK275],584,57.56,96.82,582,0.0,708.753
+WP_480801825,FAD-dependent oxidoreductase [Ruegeria sp. CF8],585,57.63,96.99,583,0.0,708.368
+WP_137930480,FAD-dependent oxidoreductase [Mesorhizobium comanense],584,57.22,96.82,582,0.0,708.368
+WP_480616488,MULTISPECIES: FAD-dependent oxidoreductase [unclassified Ruegeria],585,58.15,96.99,583,0.0,707.983
+WP_234187182,FAD-dependent oxidoreductase [Shinella sp. NM-101],584,57.39,96.82,582,0.0,707.597
+WP_337181620,FAD-dependent oxidoreductase [Shinella sp.],584,57.39,96.82,582,0.0,707.597
+WP_480860511,MULTISPECIES: FAD-dependent oxidoreductase [unclassified Ruegeria],585,57.8,96.99,583,0.0,706.827
+WP_224889466,FAD-dependent oxidoreductase [Ruegeria profundi],585,57.63,96.99,583,0.0,706.442
+WP_159351086,FAD-dependent oxidoreductase [Muricoccus harenae],587,58.45,96.82,580,0.0,706.442
+WP_480431159,FAD-dependent oxidoreductase [Ruegeria sp. AA6],585,57.46,96.99,583,0.0,706.442
+WP_183800405,FAD-dependent oxidoreductase [Rhizobium sp. BK316],584,57.56,96.82,582,0.0,706.442
+WP_488480082,FAD-dependent oxidoreductase [Mesorhizobium sp. CNPSo 4671],584,57.22,96.82,582,0.0,706.442
+WP_202351363,FAD-dependent oxidoreductase [Mesorhizobium sp. 113-1-2],584,57.04,96.82,582,0.0,706.057
+WP_241947723,FAD-dependent oxidoreductase [Shinella sp. H4-D48],584,57.24,96.49,580,0.0,705.671
+WP_413435392,FAD-dependent oxidoreductase [Rhizobium pisi],584,57.56,96.82,582,0.0,705.286
+WP_125847968,MULTISPECIES: FAD-dependent oxidoreductase [Rhizobium],584,57.56,96.82,582,0.0,704.901
+WP_525084723,FAD-dependent monooxygenase [Ruegeria sp. NH2-2],585,57.46,96.99,583,0.0,704.901
+WP_170429492,FAD-dependent oxidoreductase [Ruegeria arenilitoris],585,57.29,96.99,583,0.0,704.901
+WP_007634679,FAD-dependent oxidoreductase [Rhizobium sp. CCGE 510],584,57.22,96.82,582,0.0,704.901
+WP_480825694,MULTISPECIES: FAD-dependent oxidoreductase [unclassified Ruegeria],585,57.8,96.99,583,0.0,704.901
+WP_480513720,FAD-dependent oxidoreductase [Ruegeria sp. AB5],585,57.8,96.99,583,0.0,704.516
+WP_413718666,FAD-dependent oxidoreductase [Silicimonas lutimaris],586,56.53,96.82,582,0.0,704.516
+WP_085914343,FAD-dependent oxidoreductase [Pseudonocardia autotrophica],597,57.83,96.99,581,0.0,704.131
+WP_420864007,FAD-dependent oxidoreductase [Algirhabdus cladophorae],586,56.36,96.82,582,0.0,704.131
+WP_349371784,FAD-dependent oxidoreductase [Salinarimonas sp.],588,57.22,96.82,582,0.0,703.745
+WP_171238432,MULTISPECIES: FAD-dependent oxidoreductase [unclassified Ruegeria],585,57.12,96.99,583,0.0,703.745
+WP_170467751,FAD-dependent oxidoreductase [Ruegeria arenilitoris],585,57.46,96.99,583,0.0,703.745
+WP_211037681,FAD-dependent oxidoreductase [Leisingera sp. HS039],594,56.37,97.99,589,0.0,703.745
+WP_020819274,MULTISPECIES: FAD-dependent oxidoreductase [Sphingobium],595,63.73,92.98,557,0.0,703.36
+WP_171235924,FAD-dependent oxidoreductase [Ruegeria sp. HKCCA6837],585,57.12,96.99,583,0.0,703.36
+WP_170474097,FAD-dependent oxidoreductase [Ruegeria arenilitoris],585,56.53,96.82,582,0.0,702.975
+WP_237456752,FAD-dependent oxidoreductase [Leisingera sp. MMG026],594,56.37,97.99,589,0.0,702.975
+WP_481408688,FAD-dependent oxidoreductase [Rhizobium sp. KNZ2-6A],584,56.36,96.82,582,0.0,702.59
+WP_475205441,FAD-dependent oxidoreductase [Ruegeria arenilitoris],585,57.29,96.99,583,0.0,702.205
+WP_312412772,FAD-dependent oxidoreductase [Shinella sp.],584,57.24,96.49,580,0.0,702.205
+WP_480703383,FAD-dependent oxidoreductase [Ruegeria sp. BC3],585,57.29,96.99,583,0.0,701.819
+WP_013040398,MULTISPECIES: FAD-dependent oxidoreductase [Sphingobium],595,63.73,92.98,557,0.0,701.819
+WP_171619909,MULTISPECIES: FAD-dependent oxidoreductase [unclassified Ruegeria],585,56.95,96.99,583,0.0,701.819
+WP_477278164,MULTISPECIES: FAD-dependent oxidoreductase [unclassified Mesorhizobium],584,56.7,96.82,582,0.0,701.819
+WP_284945555,FAD-dependent oxidoreductase [Acidisoma cladoniae],589,57.44,97.66,585,0.0,701.434
+WP_173519109,MULTISPECIES: FAD-dependent oxidoreductase [Ensifer],584,57.39,96.82,582,0.0,701.434
+WP_007688891,FAD-dependent oxidoreductase [Sphingobium indicum],595,63.73,92.98,557,0.0,701.049
+WP_480676668,MULTISPECIES: FAD-dependent oxidoreductase [unclassified Ruegeria],585,57.98,96.99,583,0.0,701.049
+WP_207585373,MULTISPECIES: FAD-dependent oxidoreductase [unclassified Rhizobium],584,56.36,96.82,582,0.0,701.049
+WP_345400232,FAD-dependent oxidoreductase [Haloechinothrix salitolerans],603,60.69,96.82,580,0.0,700.664
+WP_480543872,FAD-dependent oxidoreductase [Ruegeria sp. AH7],585,57.98,96.99,583,0.0,700.664
+WP_475197370,FAD-dependent oxidoreductase [Ruegeria sp. ABM4_193],585,56.43,96.99,583,0.0,700.664
+WP_171669679,FAD-dependent oxidoreductase [Ruegeria sp. HKCCD4884],585,56.6,96.99,583,0.0,700.664
+WP_170528644,MULTISPECIES: FAD-dependent oxidoreductase [unclassified Ruegeria],585,57.29,96.99,583,0.0,699.893
+WP_129371967,FAD-dependent oxidoreductase [Leisingera sp. NJS204],594,56.03,97.99,589,0.0,699.893
+WP_433642674,FAD-dependent oxidoreductase [Mesorhizobium sp. 1B3],584,56.38,96.49,580,0.0,699.893
+WP_409625631,FAD-dependent monooxygenase [Belliella pelovolcani],583,55.38,96.15,576,0.0,699.893
+WP_275024617,FAD-dependent oxidoreductase [Ensifer adhaerens],584,56.87,96.82,582,0.0,699.893
+WP_299048796,FAD-dependent oxidoreductase [uncultured Tateyamaria sp.],585,57.93,96.49,580,0.0,699.893
+WP_039524874,FAD-dependent oxidoreductase [Ruegeria sp. ANG-S4],585,57.46,96.99,583,0.0,699.508
+WP_170690339,MULTISPECIES: FAD-dependent oxidoreductase [unclassified Ruegeria],585,57.63,96.99,583,0.0,699.508
+WP_480770237,FAD-dependent oxidoreductase [Ruegeria sp. CH8],585,57.29,96.99,583,0.0,699.123
+WP_429809352,FAD-dependent oxidoreductase [Ensifer sp. B1-9],584,57.39,96.82,582,0.0,699.123
+WP_223730138,FAD-dependent oxidoreductase [Ensifer adhaerens],584,57.22,96.82,582,0.0,698.738
+WP_164012364,MULTISPECIES: FAD-dependent oxidoreductase [Rhizobium],584,56.19,96.82,582,0.0,698.738
+WP_480699110,FAD-dependent oxidoreductase [Ruegeria sp. BG12],605,57.29,96.99,583,0.0,698.738
+WP_336173730,FAD-dependent oxidoreductase [Ensifer sp. MJa1],584,56.87,96.82,582,0.0,698.738
+WP_171181785,MULTISPECIES: FAD-dependent oxidoreductase [unclassified Ruegeria],585,56.78,96.99,583,0.0,698.738
+WP_209509725,MULTISPECIES: FAD-dependent oxidoreductase [unclassified Ruegeria],585,56.78,96.99,583,0.0,698.738
+WP_184148339,FAD-dependent oxidoreductase [Amaricoccus macauensis],585,56.9,96.49,580,0.0,698.353
+WP_480524948,FAD-dependent oxidoreductase [Ruegeria sp. AL11],605,57.46,96.99,583,0.0,698.353
+WP_171091826,MULTISPECIES: FAD-dependent oxidoreductase [unclassified Ruegeria],585,56.43,96.99,583,0.0,698.353
+WP_480827039,FAD-dependent oxidoreductase [Ruegeria sp. H4],585,57.8,96.99,583,0.0,698.353
+WP_292861624,FAD-dependent oxidoreductase [Mesorhizobium sp.],588,56.09,96.49,583,0.0,698.353
+WP_202304678,FAD-dependent oxidoreductase [Mesorhizobium sp. L-8-10],592,55.9,97.66,585,0.0,698.353
+WP_258590571,FAD-dependent oxidoreductase [Mesorhizobium sp. AR07],584,56.36,96.82,582,0.0,697.967
+WP_304375306,FAD-dependent oxidoreductase [Fluviirhizobium alvei],584,56.36,96.82,582,0.0,697.967
+WP_146288596,FAD-dependent oxidoreductase [Devosia ginsengisoli],581,58.45,96.82,580,0.0,697.967
+WP_170680884,MULTISPECIES: FAD-dependent oxidoreductase [unclassified Ruegeria],585,57.63,96.99,583,0.0,697.967
+WP_292668636,FAD-dependent oxidoreductase [Mesorhizobium sp.],584,56.53,96.82,582,0.0,697.582
+WP_334197618,FAD-dependent oxidoreductase [Sinorhizobium chiapasense],584,57.04,96.82,582,0.0,697.582
+WP_292447474,FAD-dependent oxidoreductase [Mesorhizobium sp.],584,56.53,96.82,582,0.0,697.582
+WP_018303528,FAD-dependent oxidoreductase [Wenxinia marina],586,56.9,96.49,580,0.0,697.582
+WP_209253129,FAD-dependent oxidoreductase [Ruegeria sp. R13_0],585,57.63,96.99,583,0.0,697.197
+WP_116402625,FAD-dependent oxidoreductase [Methylovirgula sp. 4M-Z18],584,57.04,96.82,582,0.0,697.197
+WP_246781051,FAD-dependent oxidoreductase [Rhizobium sp. BK602],584,56.36,96.82,582,0.0,697.197
+WP_483498213,FAD-dependent oxidoreductase [Ensifer sp. 38_S197],584,57.22,96.82,582,0.0,697.197
+WP_170644281,MULTISPECIES: FAD-dependent oxidoreductase [unclassified Ruegeria],585,57.29,96.99,583,0.0,697.197
+WP_371013576,FAD-dependent oxidoreductase [Mesorhizobium sp. RCC_202],584,56.38,96.49,580,0.0,696.812
+WP_480548173,MULTISPECIES: FAD-dependent oxidoreductase [unclassified Ruegeria],585,57.63,96.99,583,0.0,696.812
+WP_477281847,MULTISPECIES: FAD-dependent oxidoreductase [unclassified Mesorhizobium],588,55.9,96.82,585,0.0,696.812
+WP_477320973,FAD-dependent oxidoreductase [Mesorhizobium sp. P3_B5],584,56.36,96.82,582,0.0,696.812
+WP_421982858,FAD-dependent oxidoreductase [Roseibium sp.],585,55.86,96.49,580,0.0,696.812
+WP_480864912,FAD-dependent oxidoreductase [Ruegeria sp. H3],585,57.8,96.99,583,0.0,696.812
+WP_477316607,FAD-dependent oxidoreductase [Mesorhizobium sp. P2_C4],584,56.01,96.82,582,0.0,696.427
+WP_464613380,FAD-dependent oxidoreductase [Mesorhizobium subarcticum],584,56.19,96.82,582,0.0,696.427
+WP_497124079,FAD-dependent monooxygenase [Mesorhizobium sp. RCAM 05099],584,56.53,96.82,582,0.0,696.041
+WP_168843877,MULTISPECIES: FAD-dependent oxidoreductase [unclassified Rhizobium],584,57.39,96.82,582,0.0,696.041
+WP_473455322,MULTISPECIES: FAD-dependent oxidoreductase [unclassified Mesorhizobium],584,56.19,96.82,582,0.0,696.041
+WP_425085286,FAD-dependent oxidoreductase [Ruegeria profundi],585,57.46,96.99,583,0.0,696.041
+WP_451988104,FAD-dependent oxidoreductase [Amycolatopsis sp. NPDC004378],625,60.27,97.66,589,0.0,696.041
+WP_299692061,FAD-dependent monooxygenase [Tateyamaria sp. 1078],588,56.7,96.82,582,0.0,695.656
+WP_171182530,MULTISPECIES: FAD-dependent oxidoreductase [unclassified Ruegeria],585,56.26,96.99,583,0.0,695.656
+WP_202334388,FAD-dependent oxidoreductase [Mesorhizobium sp. L-8-3],592,55.9,97.66,585,0.0,695.656
+WP_008192631,FAD-dependent oxidoreductase [Roseibium alexandrii],585,56.03,96.49,580,0.0,695.656
+WP_336549461,MULTISPECIES: FAD-dependent oxidoreductase [unclassified Mesorhizobium],584,56.55,96.49,580,0.0,695.656
+WP_379094678,FAD-dependent oxidoreductase [Mesorhizobium newzealandense],584,55.84,96.82,582,0.0,695.271
+WP_477242125,FAD-dependent oxidoreductase [Mesorhizobium sp. P2_E10],588,55.9,96.82,585,0.0,695.271
+WP_379022651,FAD-dependent oxidoreductase [Mesorhizobium calcicola],584,56.19,96.82,582,0.0,694.886
+WP_127855069,FAD-dependent oxidoreductase [Mesorhizobium sp. M00.F.Ca.ET.216.01.1.1],584,56.19,96.82,582,0.0,694.886
+WP_395173890,FAD-dependent oxidoreductase [Roseibium alexandrii],585,56.03,96.49,580,0.0,694.886
+WP_184872537,FAD-dependent oxidoreductase [Mesorhizobium sangaii],584,56.01,96.82,582,0.0,694.886
+WP_480565580,MULTISPECIES: FAD-dependent oxidoreductase [unclassified Ruegeria],585,57.29,96.99,583,0.0,694.886
+WP_170660601,FAD-dependent oxidoreductase [Ruegeria sp. BG11],585,57.12,96.99,583,0.0,694.501
+WP_091582729,FAD-dependent oxidoreductase [Mesorhizobium qingshengii],584,56.19,96.82,582,0.0,694.501
+WP_481830458,FAD-dependent oxidoreductase [Mesorhizobium bavaricum],584,56.01,96.82,582,0.0,694.501
+WP_436259275,FAD-dependent oxidoreductase [Mesorhizobium caraganae],584,56.19,96.82,582,0.0,694.501
+WP_091918249,FAD-dependent oxidoreductase [Mesorhizobium sp. YR577],584,56.38,96.49,580,0.0,694.501
+WP_209227527,FAD-dependent oxidoreductase [Ruegeria sp. R14_0],585,57.46,96.99,583,0.0,694.501
+WP_477234592,FAD-dependent oxidoreductase [Mesorhizobium sp. P3_A2],584,55.84,96.82,582,0.0,694.501
+WP_018701093,FAD-dependent oxidoreductase [Amorphus coralli],584,57.22,96.82,582,0.0,694.501
+WP_204767027,FAD-dependent oxidoreductase [Lentzea nigeriaca],582,56.21,96.82,580,0.0,694.501
+WP_422019462,FAD-dependent oxidoreductase [Roseibium sp.],585,55.86,96.49,580,0.0,694.501
+WP_256753031,FAD-dependent oxidoreductase [Mesorhizobium sp. Mes31],584,56.19,96.82,582,0.0,694.115
+WP_477403297,FAD-dependent oxidoreductase [Mesorhizobium sp. P2_E7],584,56.01,96.82,582,0.0,694.115
+WP_480725516,FAD-dependent oxidoreductase [Ruegeria sp. CL3],585,57.29,96.99,583,0.0,694.115
+WP_306145372,FAD-dependent oxidoreductase [Roseibium sp. MMSF_3412],585,55.5,96.82,582,0.0,694.115
+WP_481828025,FAD-dependent oxidoreductase [Mesorhizobium bavaricum],584,56.01,96.82,582,0.0,694.115
+WP_480757485,FAD-dependent oxidoreductase [Ruegeria sp. CK3],585,57.29,96.99,583,0.0,693.73
+WP_477330770,FAD-dependent oxidoreductase [Mesorhizobium sp. P2_C5_2],588,55.73,96.82,585,0.0,693.73
+WP_096789735,FAD-dependent oxidoreductase [Phaeobacter piscinae],594,56.54,97.99,589,0.0,693.73
+WP_264210842,FAD-dependent oxidoreductase [Leisingera thetidis],585,56.63,96.66,581,0.0,693.73
+WP_336408994,MULTISPECIES: FAD-dependent oxidoreductase [unclassified Ensifer],584,56.36,96.82,582,0.0,693.73
+WP_440639669,MULTISPECIES: FAD-dependent oxidoreductase [unclassified Ensifer],584,56.53,96.82,582,0.0,693.73
+WP_040179539,FAD-dependent oxidoreductase [Phaeobacter sp. S60],594,56.37,97.99,589,0.0,693.345
+WP_222509336,FAD-dependent oxidoreductase [Leisingera daeponensis],585,56.63,96.66,581,0.0,693.345
+WP_477352214,FAD-dependent oxidoreductase [Mesorhizobium sp. P2_B5],584,56.01,96.82,582,0.0,693.345
+WP_497891472,FAD-dependent oxidoreductase [Roseibium sp.],585,55.69,96.49,580,0.0,693.345
+WP_477268956,FAD-dependent oxidoreductase [Mesorhizobium sp. P2_A8],584,55.84,96.82,582,0.0,693.345
+WP_014132286,FAD-dependent oxidoreductase [Pelagibacterium halotolerans],579,57.07,96.82,580,0.0,693.345
+WP_489859938,MULTISPECIES: FAD-dependent oxidoreductase [unclassified Mesorhizobium],584,56.19,96.82,582,0.0,692.96
+WP_040175519,FAD-dependent oxidoreductase [Phaeobacter piscinae],594,56.54,97.99,589,0.0,692.96
+WP_475220588,FAD-dependent oxidoreductase [Ruegeria sp. ABV3_008],585,57.29,96.99,583,0.0,692.96
+WP_072775700,FAD-dependent oxidoreductase [Marivita hallyeonensis],594,55.67,96.82,582,0.0,692.96
+WP_065374688,FAD-dependent oxidoreductase [Ensifer adhaerens],584,56.19,96.82,582,0.0,692.575
+WP_072606751,FAD-dependent oxidoreductase [Aquibium oceanicum],584,56.36,96.82,582,0.0,692.575
+WP_305986057,MULTISPECIES: FAD-dependent oxidoreductase [unclassified Roseibium],585,55.52,96.49,580,0.0,692.575
+WP_477222933,FAD-dependent oxidoreductase [Mesorhizobium sp. P3_A8],584,55.5,96.82,582,0.0,692.575
+WP_420336466,FAD-dependent oxidoreductase [Roseibium sp.],585,55.33,96.82,582,0.0,692.575
+WP_218374047,FAD-dependent oxidoreductase [Ensifer sp. ENS12],584,56.36,96.82,582,0.0,692.189
+WP_028746587,FAD-dependent oxidoreductase [Rhizobium mesoamericanum],584,56.36,96.82,582,0.0,692.189
+WP_477367020,FAD-dependent oxidoreductase [Mesorhizobium sp. P3_A10],588,55.38,96.82,585,0.0,692.189
+WP_040677254,FAD-dependent oxidoreductase [Rhizobium mesoamericanum],584,56.36,96.82,582,0.0,692.189
+WP_295312235,FAD-dependent oxidoreductase [Roseobacter sp.],584,56.53,96.82,582,0.0,692.189
+WP_062235159,FAD-dependent oxidoreductase [Aureimonas sp. N4],584,58.08,96.82,582,0.0,692.189
+WP_027059468,FAD-dependent oxidoreductase [Mesorhizobium loti],584,56.01,96.82,582,0.0,691.804
+WP_361100053,FAD-dependent oxidoreductase [Amycolatopsis sp. NPDC021455],589,57.07,96.82,580,0.0,691.804
+WP_127868481,MULTISPECIES: FAD-dependent oxidoreductase [unclassified Mesorhizobium],587,55.69,96.49,580,0.0,691.804
+WP_422038787,FAD-dependent oxidoreductase [Roseibium sp.],585,55.33,96.82,582,0.0,691.804
+WP_306917944,FAD-dependent oxidoreductase [Rhizobium mesoamericanum],584,56.01,96.82,582,0.0,691.804
+WP_407543623,FAD-dependent oxidoreductase [Deinococcus radiomollis],601,56.78,99.5,597,0.0,691.419
+WP_420340092,FAD-dependent oxidoreductase [Roseibium sp.],585,55.52,96.49,580,0.0,691.419
+WP_027031837,FAD-dependent oxidoreductase [Mesorhizobium loti],584,56.01,96.82,582,0.0,691.419
+WP_477267406,MULTISPECIES: FAD-dependent oxidoreductase [unclassified Mesorhizobium],584,55.33,96.82,582,0.0,691.034
+WP_195177621,FAD-dependent oxidoreductase [Mesorhizobium sp. INR15],584,55.5,96.82,582,0.0,691.034
+WP_488577694,FAD-dependent oxidoreductase [Mesorhizobium sp. CNPSo 4688],584,55.67,96.82,582,0.0,691.034
+WP_058322556,MULTISPECIES: FAD-dependent oxidoreductase [Sinorhizobium/Ensifer group],584,56.36,96.82,582,0.0,691.034
+WP_062221057,FAD-dependent oxidoreductase [Aureimonas sp. D3],584,57.9,96.82,582,0.0,691.034
+WP_110878833,MULTISPECIES: FAD-dependent oxidoreductase [Pseudomonadota],584,56.19,96.82,582,0.0,691.034
+WP_133358561,FAD-dependent oxidoreductase [Antarcticimicrobium luteum],580,56.21,96.49,580,0.0,690.649
+WP_058325971,FAD-dependent oxidoreductase [Sinorhizobium sp. Sb3],584,56.19,96.82,582,0.0,690.649
+WP_184449473,FAD-dependent oxidoreductase [Rhizobium sp. BK538],584,55.84,96.82,582,0.0,690.649
+WP_058634174,FAD-dependent oxidoreductase [Aureimonas ureilytica],584,57.9,96.82,582,0.0,690.649
+WP_459359585,FAD-dependent oxidoreductase [Roseibium sp. M-1],585,55.86,96.49,580,0.0,690.649
+WP_477401789,FAD-dependent oxidoreductase [Mesorhizobium sp. P2_F7],584,55.84,96.82,582,0.0,690.263
+WP_170724849,MULTISPECIES: FAD-dependent oxidoreductase [unclassified Ruegeria],585,57.46,96.99,583,0.0,690.263
+WP_220747905,MULTISPECIES: FAD-dependent oxidoreductase [Jannaschia],585,55.84,96.82,582,0.0,690.263
+WP_486226272,FAD-dependent oxidoreductase [Chryseotalea sp.],585,57.09,96.49,578,0.0,690.263
+WP_258608713,FAD-dependent oxidoreductase [Mesorhizobium sp. AR10],588,55.73,96.82,585,0.0,689.878
+WP_191075075,FAD-dependent oxidoreductase [Sulfitobacter aestuariivivens],586,55.23,96.99,583,0.0,689.878
+WP_487387722,FAD-dependent monooxygenase [Rhizobium sp. SRI_017],584,57.56,96.82,582,0.0,689.878
+WP_480810753,FAD-dependent oxidoreductase [Ruegeria sp. CE9],585,57.46,96.99,583,0.0,689.878
+WP_410188047,FAD-dependent oxidoreductase [Jannaschia halovivens],584,57.39,96.82,582,0.0,689.493
+WP_322415517,FAD-dependent oxidoreductase [Mesorhizobium huakuii],584,55.84,96.82,582,0.0,689.493
+WP_263825374,FAD-dependent oxidoreductase [Rhizobium sp. TRM95796],584,56.19,96.82,582,0.0,689.108
+WP_212365491,FAD-dependent oxidoreductase [Bradyrhizobium jicamae],596,58.9,97.32,584,0.0,689.108
+WP_477357943,FAD-dependent oxidoreductase [Mesorhizobium sp. P3_A9],584,55.33,96.82,582,0.0,689.108
+WP_158814358,FAD-dependent oxidoreductase [Methylocapsa sp. S129],593,57.79,96.49,578,0.0,689.108
+WP_043855320,FAD-dependent oxidoreductase [Bradyrhizobium elkanii],584,55.69,96.49,580,0.0,688.337
+WP_480541356,MULTISPECIES: FAD-dependent oxidoreductase [unclassified Ruegeria],585,56.95,96.99,583,0.0,688.337
+WP_141955971,FAD-dependent oxidoreductase [Actinoallomurus bryophytorum],582,58.79,96.82,580,0.0,688.337
+WP_298837339,FAD-dependent oxidoreductase [uncultured Roseobacter sp.],584,55.5,96.82,582,0.0,687.952
+WP_127384523,MULTISPECIES: FAD-dependent oxidoreductase [unclassified Mesorhizobium],584,56.01,96.82,582,0.0,687.952
+WP_095774993,MULTISPECIES: FAD-dependent oxidoreductase [unclassified Mesorhizobium],584,55.67,96.82,582,0.0,687.567
+WP_284267568,FAD-dependent oxidoreductase [Mesorhizobium huakuii],584,55.84,96.82,582,0.0,687.567
+WP_259987302,FAD-dependent oxidoreductase [Leisingera sp. M658],594,56.71,97.99,589,0.0,687.567
+WP_169639552,FAD-dependent oxidoreductase [Roseobacter ponti],584,56.01,96.82,582,0.0,687.182
+WP_446463020,FAD-dependent oxidoreductase [Streptomyces sp. BRA346],604,56.21,96.82,580,0.0,686.797
+WP_449696167,FAD-dependent oxidoreductase [Amycolatopsis sp. NPDC005003],589,56.9,96.82,580,0.0,686.797
+WP_223104762,FAD-dependent oxidoreductase [Dactylosporangium vinaceum],592,56.36,97.16,582,0.0,686.411
+WP_334192990,FAD-dependent oxidoreductase [Pararhodobacter sp.],585,57.22,96.82,582,0.0,686.411
+WP_253835295,FAD-dependent oxidoreductase [Actinokineospora globicatena],584,57.31,96.99,581,0.0,686.411
+WP_259997338,FAD-dependent oxidoreductase [Leisingera sp. M523],594,56.54,97.99,589,0.0,686.411
+WP_325486090,FAD-dependent oxidoreductase [Pelagibacterium sp.],579,58.0,96.82,581,0.0,686.026
+WP_260006302,FAD-dependent oxidoreductase [Leisingera sp. M527],594,56.71,97.99,589,0.0,686.026
