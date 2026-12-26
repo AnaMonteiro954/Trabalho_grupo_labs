@@ -1,0 +1,29 @@
+Accession,Organismo,Grupo,Protein length,Identity (%),Query coverage (%),E-value
+P05404,Cupriavidus pinatubonensis,Referência,370,100.0,100.0,
+WP_011178385,Burkholderiales,Próximas,370,100.0,100.0,0.0
+WP_063495247,Paraburkholderia,Próximas,370,95.41,100.0,0.0
+WP_121308854,Paraburkholderia sp. BL17N1,Próximas,370,89.46,100.0,0.0
+WP_116120959,Paraburkholderia sp. BL6669N2,Próximas,370,89.46,100.0,0.0
+WP_414954390,Caballeronia eucalypticola,Próximas,370,88.38,100.0,0.0
+WP_395065507,Paraburkholderia silvatlantica,Próximas,370,88.65,100.0,0.0
+WP_032490063,Caballeronia,Próximas,370,87.84,100.0,0.0
+WP_031358748,Caballeronia sordidicola,Próximas,370,89.46,100.0,0.0
+WP_238271647,Paraburkholderia,Próximas,370,87.03,100.0,0.0
+WP_458048713,Paraburkholderia strydomiana,Próximas,370,87.23,99.46,0.0
+WP_011489354,Pseudomonadota,Intermédias,370,64.67,99.46,1.8484300000000002e-176
+WP_063599758,Pandoraea,Intermédias,370,64.67,99.46,3.19464e-176
+WP_346814344,Cupriavidus sp. DL-D2,Intermédias,370,66.22,100.0,4.08969e-175
+WP_108565245,Pseudomonas aeruginosa,Intermédias,371,64.5,99.46,9.95147e-175
+WP_011171702,Burkholderiales,Intermédias,370,64.4,99.46,3.09935e-172
+WP_011255151,Pseudomonadota,Intermédias,370,66.49,100.0,4.42426e-171
+WP_274147355,Pseudomonas putida,Intermédias,349,64.55,93.78,1.19282e-164
+WP_398467474,Tardiphaga sp.,Distantes,388,47.83,99.19,1.3354599999999999e-112
+WP_368676336,Trinickia sp. EG282A,Distantes,384,47.41,98.92,1.11434e-111
+WP_139971894,Herbaspirillum seropedicae,Distantes,386,45.5,98.92,1.01674e-109
+WP_394089208,Xanthobacter autotrophicus,Distantes,391,48.51,99.46,1.63834e-109
+WP_483519239,Cupriavidus sp. 09_S30,Distantes,373,46.34,99.46,1.69746e-109
+WP_035024761,Aquamicrobium defluvii,Distantes,382,46.88,99.46,2.5644e-109
+WP_212031667,Bradyrhizobium sp. JYMT SZCCT0428,Distantes,379,44.99,99.46,3.25899e-109
+WP_239430668,Sporosarcina sp. ACRSL,Distantes,371,43.36,99.46,3.83806e-109
+WP_026564157,Bacillus sp. UNC41MFS5,Distantes,376,43.36,99.46,5.14752e-109
+WP_076701062,Salipiger abyssi,Distantes,385,45.11,99.19,5.42721e-109

@@ -1,0 +1,251 @@
+Accession,Description,Protein length,Identity (%),Query coverage (%),Alignment length,E-value,Bit score
+WP_011178385,MULTISPECIES: chloromuconate cycloisomerase [Burkholderiales],370,100.0,100.0,370,0.0,752.281
+WP_063495247,MULTISPECIES: chloromuconate cycloisomerase [Paraburkholderia],370,95.41,100.0,370,0.0,719.153
+WP_121308854,chloromuconate cycloisomerase [Paraburkholderia sp. BL17N1],370,89.46,100.0,370,0.0,669.078
+WP_116120959,chloromuconate cycloisomerase [Paraburkholderia sp. BL6669N2],370,89.46,100.0,370,0.0,668.307
+WP_414954390,chloromuconate cycloisomerase [Caballeronia eucalypticola],370,88.38,100.0,370,0.0,659.448
+WP_395065507,chloromuconate cycloisomerase [Paraburkholderia silvatlantica],370,88.65,100.0,370,0.0,648.277
+WP_032490063,MULTISPECIES: chloromuconate cycloisomerase [Caballeronia],370,87.84,100.0,370,0.0,642.114
+WP_031358748,chloromuconate cycloisomerase [Caballeronia sordidicola],370,89.46,100.0,370,0.0,641.728
+WP_238271647,MULTISPECIES: chloromuconate cycloisomerase [Paraburkholderia],370,87.03,100.0,370,0.0,640.188
+WP_458048713,chloromuconate cycloisomerase [Paraburkholderia strydomiana],370,87.23,99.46,368,0.0,629.402
+WP_223995860,"chloromuconate cycloisomerase, partial [Cupriavidus pampae]",298,100.0,80.54,298,0.0,606.29
+WP_011489354,MULTISPECIES: muconate cycloisomerase family protein [Pseudomonadota],370,64.67,99.46,368,1.84843e-176,505.368
+WP_063599758,MULTISPECIES: muconate cycloisomerase family protein [Pandoraea],370,64.67,99.46,368,3.19464e-176,504.982
+WP_346814344,muconate cycloisomerase family protein [Cupriavidus sp. DL-D2],370,66.22,100.0,370,4.08969e-175,501.901
+WP_108565245,muconate cycloisomerase family protein [Pseudomonas aeruginosa],371,64.5,99.46,369,9.95147e-175,501.13
+WP_011171702,MULTISPECIES: muconate cycloisomerase family protein [Burkholderiales],370,64.4,99.46,368,3.09935e-172,494.582
+WP_011255151,MULTISPECIES: muconate cycloisomerase family protein [Pseudomonadota],370,66.49,100.0,370,4.42426e-171,491.886
+WP_274147355,"muconate cycloisomerase family protein, partial [Pseudomonas putida]",349,64.55,93.78,347,1.19282e-164,474.552
+WP_398467474,muconate/chloromuconate family cycloisomerase [Tardiphaga sp.],388,47.83,99.19,368,1.33546e-112,343.969
+WP_368676336,muconate/chloromuconate family cycloisomerase [Trinickia sp. EG282A],384,47.41,98.92,367,1.11434e-111,341.658
+WP_018439302,muconate/chloromuconate family cycloisomerase [Trinickia symbiotica],384,47.14,98.92,367,1.81809e-111,340.887
+WP_107151364,muconate/chloromuconate family cycloisomerase [Trinickia symbiotica],384,46.87,98.92,367,3.53017e-111,340.117
+WP_139971894,muconate/chloromuconate family cycloisomerase [Herbaspirillum seropedicae],386,45.5,98.92,367,1.01674e-109,336.65
+WP_013235606,muconate/chloromuconate family cycloisomerase [Herbaspirillum seropedicae],386,45.5,98.92,367,1.45565e-109,336.265
+WP_394089208,muconate/chloromuconate family cycloisomerase [Xanthobacter autotrophicus],391,48.51,99.46,369,1.63834e-109,336.265
+WP_483519239,muconate/chloromuconate family cycloisomerase [Cupriavidus sp. 09_S30],373,46.34,99.46,369,1.69746e-109,335.495
+WP_035024761,muconate cycloisomerase family protein [Aquamicrobium defluvii],382,46.88,99.46,369,2.5644e-109,335.495
+WP_160473525,MULTISPECIES: muconate/chloromuconate family cycloisomerase [unclassified Cupriavidus],372,46.87,98.92,367,2.92423e-109,334.724
+WP_433692202,muconate/chloromuconate family cycloisomerase [Herbaspirillum seropedicae],386,45.5,98.92,367,2.95134e-109,335.495
+WP_212031667,muconate cycloisomerase family protein [Bradyrhizobium sp. JYMT SZCCT0428],379,44.99,99.46,369,3.25899e-109,335.109
+WP_239430668,muconate cycloisomerase family protein [Sporosarcina sp. ACRSL],371,43.36,99.46,369,3.83806e-109,334.724
+WP_443114218,muconate/chloromuconate family cycloisomerase [Herbaspirillum seropedicae],386,45.5,98.92,367,4.22527e-109,335.109
+WP_343721930,muconate/chloromuconate family cycloisomerase [Herbaspirillum seropedicae],386,45.5,98.92,367,4.51012e-109,335.109
+WP_432363331,muconate cycloisomerase family protein [Sporosarcina sp. UB5],371,43.36,99.46,369,4.66821e-109,334.339
+WP_026564157,muconate cycloisomerase family protein [Bacillus sp. UNC41MFS5],376,43.36,99.46,369,5.14752e-109,334.339
+WP_076701062,muconate/chloromuconate family cycloisomerase [Salipiger abyssi],385,45.11,99.19,368,5.42721e-109,334.724
+WP_078199385,MULTISPECIES: muconate/chloromuconate family cycloisomerase [Cupriavidus],372,46.32,98.92,367,5.55571e-109,334.339
+WP_069374706,muconate/chloromuconate family cycloisomerase [Herbaspirillum seropedicae],386,45.5,98.92,367,6.11518e-109,334.724
+WP_525257893,muconate/chloromuconate family cycloisomerase [Neobacillus sp. B4567],376,43.09,99.46,369,9.26117e-109,333.954
+WP_071020068,MULTISPECIES: muconate/chloromuconate family cycloisomerase [Cupriavidus],373,45.8,99.46,369,9.26306e-109,333.569
+WP_436224064,MULTISPECIES: muconate/chloromuconate family cycloisomerase [Cupriavidus],372,46.32,98.92,367,1.16404e-108,333.183
+WP_316901827,muconate/chloromuconate family cycloisomerase [Ralstonia edaphi],369,46.87,98.92,367,1.20266e-108,333.183
+WP_218346098,muconate cycloisomerase family protein [Bacillus sp. sid0103],376,43.36,99.46,369,1.35513e-108,333.183
+WP_183827624,muconate/chloromuconate family cycloisomerase [Aquamicrobium lusatiense],382,47.14,98.92,367,1.38358e-108,333.569
+WP_340524807,muconate/chloromuconate family cycloisomerase [Cupriavidus necator],372,46.59,98.92,367,1.40047e-108,333.183
+WP_479946858,muconate/chloromuconate family cycloisomerase [Cupriavidus necator],372,46.32,98.92,367,1.51127e-108,333.183
+WP_394089500,muconate/chloromuconate family cycloisomerase [Xanthobacter autotrophicus],391,48.24,99.46,369,1.57206e-108,333.569
+WP_130184929,muconate/chloromuconate family cycloisomerase [Pseudoduganella lutea],369,46.59,98.92,367,1.68498e-108,332.798
+WP_251626795,muconate cycloisomerase family protein [Sporosarcina luteola],371,43.36,99.46,369,1.96212e-108,332.798
+WP_464225935,muconate/chloromuconate family cycloisomerase [Cupriavidus sp. LA-1],372,46.05,98.92,367,1.98351e-108,332.798
+WP_010810424,MULTISPECIES: muconate/chloromuconate family cycloisomerase [Cupriavidus],372,46.32,98.92,367,2.26005e-108,332.798
+WP_013952182,MULTISPECIES: muconate/chloromuconate family cycloisomerase [Cupriavidus],372,46.32,98.92,367,2.33501e-108,332.413
+WP_280199707,MULTISPECIES: muconate cycloisomerase family protein [Aquamicrobium],382,47.14,98.92,367,2.4889e-108,332.798
+WP_422650425,muconate/chloromuconate family cycloisomerase [Cupriavidus sp. H18C1],374,45.5,98.92,367,2.49213e-108,332.413
+WP_082386695,MULTISPECIES: muconate cycloisomerase family protein [Actibacterium],382,45.5,98.92,367,2.62795e-108,332.798
+WP_239800671,muconate cycloisomerase family protein [Aquamicrobium sp. NLF2-7],382,47.14,98.92,367,2.80512e-108,332.798
+WP_050476139,muconate/chloromuconate family cycloisomerase [Herbaspirillum rhizosphaerae],384,44.14,98.92,367,2.9603e-108,332.798
+WP_274620084,muconate/chloromuconate family cycloisomerase [Herbaspirillum sp. C7C2],386,44.96,98.92,367,3.05661e-108,332.798
+WP_244795651,MULTISPECIES: muconate/chloromuconate family cycloisomerase [Caballeronia],375,44.29,99.19,368,3.23507e-108,332.413
+WP_138117096,MULTISPECIES: muconate cycloisomerase family protein [Priestia],377,41.73,99.46,369,3.76606e-108,332.413
+WP_207019225,muconate cycloisomerase family protein [Salipiger abyssi],385,44.84,99.19,368,4.32979e-108,332.413
+WP_083657904,muconate/chloromuconate family cycloisomerase [Herbaspirillum camelliae],386,45.23,98.92,367,4.62016e-108,332.413
+WP_211942859,MULTISPECIES: muconate/chloromuconate family cycloisomerase [Cupriavidus],373,46.07,99.46,369,4.63271e-108,332.028
+WP_165322482,muconate cycloisomerase family protein [Rhizorhabdus phycosphaerae],387,47.15,99.46,369,5.03824e-108,332.413
+WP_199030353,muconate/chloromuconate family cycloisomerase [Ralstonia sp. ASV6],369,47.41,98.92,367,5.63574e-108,331.643
+WP_446276371,muconate/chloromuconate family cycloisomerase [Salipiger abyssi],385,44.57,99.19,368,5.74416e-108,332.028
+WP_313835911,muconate/chloromuconate family cycloisomerase [Cupriavidus sp. SZY C1],374,46.05,98.92,367,6.21321e-108,331.643
+WP_018313997,muconate/chloromuconate family cycloisomerase [Cupriavidus sp. UYPR2.512],381,47.41,98.92,367,6.27322e-108,331.643
+WP_477118393,muconate/chloromuconate family cycloisomerase [Cupriavidus sp. 01T418],373,46.07,99.46,369,6.85283e-108,331.257
+WP_034300507,muconate/chloromuconate family cycloisomerase [Herbaspirillum sp. RV1423],378,43.63,99.46,369,6.92271e-108,331.643
+WP_321365217,muconate cycloisomerase family protein [uncultured Celeribacter sp.],382,45.11,99.19,368,9.68839e-108,331.257
+WP_149577387,muconate/chloromuconate family cycloisomerase [Xanthobacter oligotrophicus],391,47.97,99.46,369,1.01961e-107,331.643
+WP_423193560,muconate/chloromuconate family cycloisomerase [Cupriavidus sp. H18C2],374,46.05,98.92,367,1.2327e-107,330.872
+WP_131146502,muconate/chloromuconate family cycloisomerase [Pseudoduganella albidiflava],369,46.59,98.92,367,1.51634e-107,330.487
+WP_412505254,muconate/chloromuconate family cycloisomerase [Roseovarius halophilus (ex Wu et al. 2025)],383,45.65,99.19,368,1.68625e-107,330.872
+WP_144196563,muconate/chloromuconate family cycloisomerase [Cupriavidus campinensis],373,45.8,99.46,369,1.70843e-107,330.487
+WP_226109268,muconate/chloromuconate family cycloisomerase [Cupriavidus sp. DB3],374,45.78,98.92,367,1.80365e-107,330.487
+WP_413443577,muconate/chloromuconate family cycloisomerase [Herbaspirillum frisingense],386,44.96,98.92,367,1.81771e-107,330.872
+WP_064574185,muconate/chloromuconate family cycloisomerase [Cupriavidus gilardii],374,45.23,98.92,367,2.01085e-107,330.102
+WP_456804497,muconate/chloromuconate family cycloisomerase [Cupriavidus sp. CP313],372,46.05,98.92,367,2.24244e-107,330.102
+WP_441623687,MULTISPECIES: muconate/chloromuconate family cycloisomerase [unclassified Cupriavidus],381,45.78,98.92,367,2.31262e-107,330.487
+WP_261662185,muconate/chloromuconate family cycloisomerase [Cupriavidus gilardii],374,45.5,98.92,367,2.39299e-107,330.102
+WP_018313547,muconate/chloromuconate family cycloisomerase [Cupriavidus sp. UYPR2.512],372,46.05,98.92,367,2.52739e-107,330.102
+WP_343650432,muconate/chloromuconate family cycloisomerase [Herbaspirillum sp.],397,44.41,98.92,367,2.64493e-107,330.872
+WP_272901284,muconate/chloromuconate family cycloisomerase [Herbaspirillum frisingense],386,44.69,98.92,367,2.96456e-107,330.102
+WP_006576066,MULTISPECIES: muconate/chloromuconate family cycloisomerase [unclassified Cupriavidus],374,45.23,98.92,367,3.14053e-107,329.717
+WP_429320723,muconate/chloromuconate family cycloisomerase [Paraburkholderia sp. GAS448],384,46.07,99.46,369,3.1667e-107,330.102
+WP_305778100,muconate/chloromuconate family cycloisomerase [Herbaspirillum sp. VT-16-41],386,44.69,98.92,367,3.30497e-107,330.102
+WP_115665453,muconate/chloromuconate family cycloisomerase [Cupriavidus taiwanensis],372,45.78,98.92,367,3.35323e-107,329.717
+WP_207466110,MULTISPECIES: muconate cycloisomerase family protein [Achromobacter],408,44.32,99.19,370,3.44348e-107,330.872
+WP_211958341,muconate/chloromuconate family cycloisomerase [Cupriavidus numazuensis],372,46.32,98.92,367,3.57932e-107,329.717
+WP_477105248,MULTISPECIES: muconate/chloromuconate family cycloisomerase [unclassified Cupriavidus],374,46.05,98.92,367,3.61738e-107,329.717
+WP_092294931,MULTISPECIES: muconate/chloromuconate family cycloisomerase [unclassified Cupriavidus],374,46.05,98.92,367,3.77819e-107,329.717
+WP_441592730,MULTISPECIES: muconate/chloromuconate family cycloisomerase [unclassified Cupriavidus],374,46.05,98.92,367,3.81949e-107,329.717
+WP_316154807,muconate/chloromuconate family cycloisomerase [Cupriavidus sp. BIC8F],372,46.32,98.92,367,3.82064e-107,329.331
+WP_454757917,muconate/chloromuconate family cycloisomerase [Cupriavidus campinensis],374,46.05,98.92,367,4.21218e-107,329.331
+WP_149138006,MULTISPECIES: muconate/chloromuconate family cycloisomerase [unclassified Cupriavidus],373,45.8,99.46,369,4.49689e-107,329.331
+WP_265634718,MULTISPECIES: muconate/chloromuconate family cycloisomerase [Cupriavidus],374,45.78,98.92,367,4.74736e-107,329.331
+WP_477115185,muconate/chloromuconate family cycloisomerase [Cupriavidus sp. 01L45],373,46.07,99.46,369,4.80006e-107,329.331
+WP_124686349,muconate/chloromuconate family cycloisomerase [Cupriavidus pauculus],374,46.05,98.92,367,4.9584e-107,329.331
+WP_035871862,MULTISPECIES: muconate/chloromuconate family cycloisomerase [Cupriavidus],373,46.07,99.46,369,5.01345e-107,329.331
+WP_326491453,muconate/chloromuconate family cycloisomerase [Herbaspirillum frisingense],386,44.41,98.92,367,5.39009e-107,329.717
+WP_029050710,MULTISPECIES: muconate/chloromuconate family cycloisomerase [Burkholderiaceae],374,45.78,98.92,367,5.77369e-107,328.946
+WP_152486704,muconate/chloromuconate family cycloisomerase [Herbaspirillum frisingense],386,44.69,98.92,367,5.94402e-107,329.331
+WP_053823519,muconate/chloromuconate family cycloisomerase [Cupriavidus gilardii],374,45.5,98.92,367,6.43688e-107,328.946
+WP_076397214,muconate/chloromuconate family cycloisomerase [Rhizobium sp. RU33A],393,44.96,98.92,367,6.97307e-107,329.717
+WP_116320526,muconate/chloromuconate family cycloisomerase [Cupriavidus sp. P-10],383,45.8,99.46,369,7.15866e-107,329.331
+WP_011297852,MULTISPECIES: muconate/chloromuconate family cycloisomerase [Cupriavidus],374,46.05,98.92,367,7.2547e-107,328.946
+WP_429918609,muconate cycloisomerase family protein [Lederbergia citrisecunda],371,42.82,99.46,369,7.25818e-107,328.946
+WP_220630268,muconate/chloromuconate family cycloisomerase [Cupriavidus pinatubonensis],372,46.59,98.92,367,7.57977e-107,328.561
+WP_232205329,muconate/chloromuconate family cycloisomerase [Cupriavidus sp. UGS-1],374,44.96,98.92,367,8.44752e-107,328.561
+WP_439687127,muconate/chloromuconate family cycloisomerase [Cupriavidus oxalaticus],372,45.5,98.92,367,8.82611e-107,328.561
+WP_477153721,muconate/chloromuconate family cycloisomerase [Cupriavidus sp. 10T424],374,46.05,98.92,367,8.91948e-107,328.561
+WP_316680607,muconate/chloromuconate family cycloisomerase [Ralstonia flaminis],369,47.14,98.92,367,8.92605e-107,328.561
+WP_231804964,muconate/chloromuconate family cycloisomerase [Stenotrophomonas sp. MMGLT7],384,44.69,98.92,367,9.3905e-107,328.946
+WP_322015224,muconate/chloromuconate family cycloisomerase [Paraburkholderia sp. J12],381,46.32,98.92,367,9.92565e-107,328.946
+WP_306851618,muconate/chloromuconate family cycloisomerase [Cupriavidus necator],372,45.78,98.92,367,9.94753e-107,328.561
+WP_317924534,MULTISPECIES: muconate/chloromuconate family cycloisomerase [Cupriavidus],383,45.8,99.46,369,1.08199e-106,328.561
+WP_044562897,muconate/chloromuconate family cycloisomerase [Azospirillum sp. B4],389,44.02,99.19,368,1.13948e-106,328.946
+WP_066094950,muconate/chloromuconate family cycloisomerase [Xanthomonas massiliensis],384,44.69,98.92,367,1.15446e-106,328.561
+WP_394074135,muconate/chloromuconate family cycloisomerase [Xanthobacter autotrophicus],391,45.53,99.46,369,1.31105e-106,328.946
+WP_477136157,MULTISPECIES: muconate/chloromuconate family cycloisomerase [unclassified Cupriavidus],374,46.05,98.92,367,1.31926e-106,328.176
+WP_012435507,MULTISPECIES: muconate/chloromuconate family cycloisomerase [Ralstonia],369,47.14,98.92,367,1.48808e-106,327.791
+WP_004626829,MULTISPECIES: muconate/chloromuconate family cycloisomerase [Ralstonia],369,47.14,98.92,367,1.48808e-106,327.791
+WP_171514953,muconate/chloromuconate family cycloisomerase [Cupriavidus necator],372,45.5,98.92,367,1.5037e-106,328.176
+WP_464996523,muconate/chloromuconate family cycloisomerase [Pseudoduganella sp. jia 12],369,45.5,98.92,367,1.58841e-106,327.791
+WP_048932990,MULTISPECIES: muconate/chloromuconate family cycloisomerase [Ralstonia],369,47.14,98.92,367,1.6955e-106,327.791
+WP_400313170,muconate/chloromuconate family cycloisomerase [Cupriavidus sp. NPDC089707],381,45.8,99.46,369,1.82444e-106,328.176
+WP_012761959,MULTISPECIES: muconate/chloromuconate family cycloisomerase [Ralstonia],369,47.14,98.92,367,1.8496e-106,327.791
+WP_376992232,muconate/chloromuconate family cycloisomerase [Cupriavidus pinatubonensis],372,45.78,98.92,367,1.91006e-106,327.791
+WP_318235706,MULTISPECIES: muconate/chloromuconate family cycloisomerase [unclassified Cupriavidus],373,45.8,99.46,369,2.17585e-106,327.791
+WP_322207833,muconate/chloromuconate family cycloisomerase [Herbaspirillum sp. RTI4],393,42.28,99.46,369,2.18242e-106,328.176
+WP_039015670,muconate/chloromuconate family cycloisomerase [Cupriavidus sp. IDO],381,46.87,98.92,367,2.19474e-106,327.791
+WP_245749502,muconate cycloisomerase family protein [Gemmobacter aquatilis],382,46.47,99.19,368,2.29144e-106,327.791
+WP_011154306,muconate/chloromuconate family cycloisomerase [Cupriavidus necator],372,45.78,98.92,367,2.32298e-106,327.405
+WP_483673387,MULTISPECIES: muconate/chloromuconate family cycloisomerase [unclassified Cupriavidus],372,46.05,98.92,367,2.32298e-106,327.405
+WP_473643118,muconate cycloisomerase family protein [Sporosarcina sp. QA0331],372,42.78,98.92,367,2.34837e-106,327.405
+WP_104535222,muconate/chloromuconate family cycloisomerase [Xanthomonas arboricola],386,44.44,99.46,369,2.5503e-106,327.791
+WP_488857637,muconate/chloromuconate family cycloisomerase [Cupriavidus sp. F041],373,46.3,98.38,365,2.61758e-106,327.405
+WP_427307353,muconate/chloromuconate family cycloisomerase [Cupriavidus sp. H39],372,45.5,98.92,367,2.6181e-106,327.405
+WP_215530964,MULTISPECIES: muconate/chloromuconate family cycloisomerase [unclassified Cupriavidus],374,45.5,98.92,367,2.76322e-106,327.405
+WP_400395310,MULTISPECIES: muconate/chloromuconate family cycloisomerase [unclassified Cupriavidus],374,45.5,98.92,367,2.98172e-106,327.405
+WP_305037727,MULTISPECIES: muconate/chloromuconate family cycloisomerase [unclassified Herbaspirillum],386,44.69,98.92,367,3.10134e-106,327.791
+WP_477139179,muconate/chloromuconate family cycloisomerase [Cupriavidus sp. 05T41],381,45.5,98.92,367,3.10775e-106,327.405
+WP_488748443,muconate/chloromuconate family cycloisomerase [Cupriavidus sp. 22TCCZM01-3],374,45.78,98.92,367,3.1827e-106,327.405
+WP_211953246,muconate/chloromuconate family cycloisomerase [Cupriavidus numazuensis],374,45.78,98.92,367,3.28822e-106,327.02
+WP_483732223,MULTISPECIES: muconate/chloromuconate family cycloisomerase [unclassified Cupriavidus],374,45.78,98.92,367,3.50987e-106,327.02
+WP_483734130,muconate/chloromuconate family cycloisomerase [Cupriavidus sp. C2SS-8b],374,45.78,98.92,367,3.54823e-106,327.02
+WP_223989369,muconate/chloromuconate family cycloisomerase [Cupriavidus pampae],373,46.59,98.92,367,3.6667e-106,327.02
+WP_381447562,muconate cycloisomerase family protein [Sporosarcina koreensis],371,42.28,99.46,369,3.66816e-106,327.02
+WP_019170145,muconate/chloromuconate family cycloisomerase [Pseudaminobacter salicylatoxidans],383,46.59,98.92,367,3.69519e-106,327.405
+WP_116601347,muconate/chloromuconate family cycloisomerase [Cupriavidus alkaliphilus],372,45.23,98.92,367,3.78906e-106,327.02
+WP_293838515,muconate/chloromuconate family cycloisomerase [Sphingopyxis sp.],385,44.72,99.46,369,3.81439e-106,327.405
+WP_342913620,muconate/chloromuconate family cycloisomerase [Cupriavidus oxalaticus],383,45.53,99.46,369,3.81766e-106,327.405
+WP_323772084,muconate/chloromuconate family cycloisomerase [Antarctobacter sp.],383,44.84,99.19,368,3.90156e-106,327.405
+WP_238266034,muconate/chloromuconate family cycloisomerase [Cupriavidus pauculus],374,45.23,98.92,367,4.17672e-106,327.02
+WP_232042800,muconate/chloromuconate family cycloisomerase [Ralstonia wenshanensis],369,46.87,98.92,367,4.22648e-106,326.635
+WP_228461526,muconate cycloisomerase family protein [Paracoccus liaowanqingii],442,45.65,99.19,368,4.28408e-106,329.331
+WP_209754069,muconate/chloromuconate family cycloisomerase [Cupriavidus consociatus],383,45.53,99.46,369,4.44509e-106,327.02
+WP_343617910,MULTISPECIES: muconate/chloromuconate family cycloisomerase [Ralstonia],369,46.87,98.92,367,4.56073e-106,326.635
+WP_488679024,muconate/chloromuconate family cycloisomerase [Cupriavidus sp. 21MJTG02-4],374,45.78,98.92,367,4.60606e-106,326.635
+WP_109612585,muconate/chloromuconate family cycloisomerase [Pseudaminobacter salicylatoxidans],383,46.32,98.92,367,4.84889e-106,327.02
+WP_183284208,muconate/chloromuconate family cycloisomerase [Cupriavidus alkaliphilus],372,45.23,98.92,367,5.13739e-106,326.635
+WP_310838316,muconate/chloromuconate family cycloisomerase [Herbaspirillum huttiense],386,44.41,98.92,367,5.28225e-106,327.02
+WP_434290063,muconate cycloisomerase family protein [Celeribacter sp. SCSIO 80788],387,45.65,99.19,368,5.39568e-106,327.02
+WP_276100452,muconate/chloromuconate family cycloisomerase [Cupriavidus sp. WKF15],374,45.5,98.92,367,5.85061e-106,326.635
+WP_475517871,muconate cycloisomerase family protein [Roseivivax marinus],383,45.11,99.19,368,5.89664e-106,327.02
+WP_116575719,MULTISPECIES: muconate/chloromuconate family cycloisomerase [Ralstonia],369,46.87,98.92,367,6.25139e-106,326.25
+WP_460483776,muconate/chloromuconate family cycloisomerase [Cupriavidus yeoncheonensis],374,45.5,98.92,367,6.8124e-106,326.25
+WP_483714084,muconate/chloromuconate family cycloisomerase [Cupriavidus sp. C3SS-1],374,45.78,98.92,367,7.35106e-106,326.25
+WP_439891220,muconate/chloromuconate family cycloisomerase [Ralstonia sp. 25C],369,46.87,98.92,367,7.43926e-106,326.25
+WP_488744487,muconate/chloromuconate family cycloisomerase [Cupriavidus sp. 22TCCZM04-2],374,45.78,98.92,367,7.9323e-106,326.25
+WP_313908725,muconate/chloromuconate family cycloisomerase [Rheinheimera sp. MMS21-TC3],370,42.51,98.92,367,8.02616e-106,326.25
+WP_394075743,muconate/chloromuconate family cycloisomerase [Xanthobacter autotrophicus],391,48.24,99.46,369,8.13638e-106,326.635
+WP_444632868,muconate/chloromuconate family cycloisomerase [Cupriavidus oxalaticus],383,45.26,99.46,369,8.16969e-106,326.635
+WP_370886353,muconate/chloromuconate family cycloisomerase [Caballeronia sp. RCC_10],375,43.48,99.19,368,8.37312e-106,326.25
+WP_114132746,MULTISPECIES: muconate/chloromuconate family cycloisomerase [Cupriavidus],381,46.87,98.92,367,8.44746e-106,326.25
+WP_035864157,MULTISPECIES: muconate/chloromuconate family cycloisomerase [Cupriavidus],372,45.78,98.92,367,8.65728e-106,325.865
+WP_153955965,muconate/chloromuconate family cycloisomerase [Cupriavidus necator],381,46.87,98.92,367,9.21484e-106,326.25
+WP_102662358,MULTISPECIES: muconate/chloromuconate family cycloisomerase [Herbaspirillum],386,44.41,98.92,367,9.49896e-106,326.635
+WP_151072009,muconate/chloromuconate family cycloisomerase [Cupriavidus oxalaticus],383,45.26,99.46,369,9.82753e-106,326.25
+WP_441620622,MULTISPECIES: muconate/chloromuconate family cycloisomerase [unclassified Cupriavidus],374,46.05,98.92,367,1.00755e-105,325.865
+WP_309404843,muconate/chloromuconate family cycloisomerase [Cupriavidus basilensis],373,45.26,99.46,369,1.00781e-105,325.865
+WP_459374491,muconate/chloromuconate family cycloisomerase [Cupriavidus sp. PET2-C1],373,45.26,99.46,369,1.00781e-105,325.865
+WP_209488594,MULTISPECIES: muconate/chloromuconate family cycloisomerase [Xanthobacter],394,44.14,98.92,367,1.04267e-105,326.635
+WP_488744653,muconate/chloromuconate family cycloisomerase [Cupriavidus sp. 22TCCZM04-2],374,45.78,98.92,367,1.05233e-105,325.865
+WP_253539332,muconate/chloromuconate family cycloisomerase [Ralstonia chuxiongensis],369,46.87,98.92,367,1.06501e-105,325.865
+WP_110188392,muconate cycloisomerase family protein [Pokkaliibacter plantistimulans],375,46.87,98.92,367,1.07516e-105,325.865
+WP_414560633,muconate/chloromuconate family cycloisomerase [Ralstonia wenshanensis],369,46.87,98.92,367,1.07666e-105,325.865
+WP_043352961,MULTISPECIES: muconate/chloromuconate family cycloisomerase [Cupriavidus],373,45.26,99.46,369,1.09938e-105,325.865
+WP_394029772,muconate/chloromuconate family cycloisomerase [Xanthobacter wiegelii],394,44.14,98.92,367,1.1129e-105,326.635
+WP_112184876,MULTISPECIES: muconate/chloromuconate family cycloisomerase [Ralstonia],369,46.87,98.92,367,1.12451e-105,325.479
+WP_483711392,muconate/chloromuconate family cycloisomerase [Cupriavidus sp. C3SS-1],374,45.78,98.92,367,1.13553e-105,325.865
+WP_316149840,muconate/chloromuconate family cycloisomerase [Cupriavidus sp. BIC8F],381,46.59,98.92,367,1.17039e-105,325.865
+WP_092970410,MULTISPECIES: muconate/chloromuconate family cycloisomerase [unclassified Ralstonia],369,46.87,98.92,367,1.1745e-105,325.479
+WP_330867975,muconate/chloromuconate family cycloisomerase [Paraburkholderia sp.],375,44.14,98.92,367,1.25189e-105,325.865
+WP_013956905,MULTISPECIES: muconate/chloromuconate family cycloisomerase [Cupriavidus],381,46.87,98.92,367,1.26291e-105,325.865
+WP_154208437,muconate/chloromuconate family cycloisomerase [Ralstonia pickettii],369,47.14,98.92,367,1.26737e-105,325.479
+WP_024975700,MULTISPECIES: muconate/chloromuconate family cycloisomerase [Ralstonia],369,46.87,98.92,367,1.3676e-105,325.479
+WP_343660071,muconate/chloromuconate family cycloisomerase [Ralstonia sp.],369,46.87,98.92,367,1.3676e-105,325.479
+WP_092143547,muconate/chloromuconate family cycloisomerase [Cupriavidus sp. YR651],374,46.05,98.92,367,1.41131e-105,325.479
+WP_102067184,muconate/chloromuconate family cycloisomerase [Ralstonia pickettii],369,46.87,98.92,367,1.45978e-105,325.479
+WP_316887816,muconate/chloromuconate family cycloisomerase [Ralstonia edaphi],369,46.59,98.92,367,1.49187e-105,325.479
+WP_035816921,muconate/chloromuconate family cycloisomerase [Cupriavidus sp. SK-4],381,46.87,98.92,367,1.55258e-105,325.865
+WP_131144921,muconate/chloromuconate family cycloisomerase [Pseudoduganella albidiflava],380,42.32,100.0,371,1.55321e-105,325.865
+WP_482583351,muconate/chloromuconate family cycloisomerase [Pseudogulbenkiania sp. AW2-16],369,45.23,98.92,367,1.62744e-105,325.094
+WP_334395988,muconate/chloromuconate family cycloisomerase [Bradyrhizobium sp. AZCC 2289],391,45.92,99.19,368,1.63089e-105,325.865
+WP_413412209,MULTISPECIES: muconate/chloromuconate family cycloisomerase [unclassified Ralstonia],369,46.87,98.92,367,1.69978e-105,325.094
+WP_444838916,muconate/chloromuconate family cycloisomerase [Bradyrhizobium sp.],379,47.7,99.46,369,1.73221e-105,325.479
+WP_394037174,muconate/chloromuconate family cycloisomerase [Xanthobacter autotrophicus],391,48.24,99.46,369,1.79842e-105,325.865
+WP_322016687,MULTISPECIES: muconate/chloromuconate family cycloisomerase [Ralstonia],369,46.59,98.92,367,1.83419e-105,325.094
+WP_340345144,muconate/chloromuconate family cycloisomerase [Variovorax rhizosphaerae],384,47.68,98.92,367,1.84497e-105,325.479
+WP_104151839,muconate cycloisomerase family protein [Pokkaliibacter plantistimulans],375,46.87,98.92,367,1.85148e-105,325.479
+WP_464980981,muconate/chloromuconate family cycloisomerase [Pseudoduganella sp. jia 9],380,42.32,100.0,371,1.90947e-105,325.479
+WP_138398532,muconate/chloromuconate family cycloisomerase [Xanthobacter autotrophicus],391,48.24,99.46,369,1.94053e-105,325.865
+WP_366171528,muconate/chloromuconate family cycloisomerase [Arthrobacter sp. NPDC080086],369,46.87,98.92,367,2.02274e-105,325.094
+WP_415023792,muconate/chloromuconate family cycloisomerase [Bradyrhizobium sp.],391,47.28,99.19,368,2.07124e-105,325.865
+WP_172330553,muconate cycloisomerase family protein [Mangrovicoccus sp. HB161399],381,44.44,99.46,369,2.12781e-105,325.479
+WP_276101723,muconate/chloromuconate family cycloisomerase [Cupriavidus sp. WKF15],374,45.5,98.92,367,2.25229e-105,325.094
+WP_281611092,muconate/chloromuconate family cycloisomerase [Pseudoduganella sp. SL102],369,45.78,98.92,367,2.40706e-105,324.709
+WP_477126843,muconate/chloromuconate family cycloisomerase [Cupriavidus sp. 01L46],373,45.26,99.46,369,2.5391e-105,324.709
+WP_346540958,muconate/chloromuconate family cycloisomerase [Achromobacter spanius],381,43.32,98.92,367,2.76191e-105,325.094
+WP_481362327,muconate/chloromuconate family cycloisomerase [Paraburkholderia terricola],375,43.75,99.19,368,2.82898e-105,324.709
+WP_440818540,MULTISPECIES: muconate/chloromuconate family cycloisomerase [unclassified Ralstonia],369,46.59,98.92,367,3.05746e-105,324.709
+WP_426398609,muconate/chloromuconate family cycloisomerase [Ralstonia sp. R-29],369,46.87,98.92,367,3.26355e-105,324.324
+WP_343549465,muconate/chloromuconate family cycloisomerase [Ralstonia sp.],369,46.87,98.92,367,3.37175e-105,324.324
+WP_010811733,MULTISPECIES: muconate/chloromuconate family cycloisomerase [Cupriavidus],381,46.59,98.92,367,3.39536e-105,324.709
+WP_393990651,muconate/chloromuconate family cycloisomerase [Xanthobacter oligotrophicus],391,48.24,99.46,369,3.64404e-105,325.094
+WP_130356923,muconate/chloromuconate family cycloisomerase [Pigmentiphaga kullae],374,45.23,98.92,367,3.67335e-105,324.709
+WP_296558515,MULTISPECIES: muconate/chloromuconate family cycloisomerase [unclassified Pigmentiphaga],374,44.96,98.92,367,3.79511e-105,324.324
+WP_464189800,muconate cycloisomerase family protein [Chelatococcus sp. KU-N122],382,44.99,99.46,369,4.45327e-105,324.709
+WP_340529127,muconate/chloromuconate family cycloisomerase [Cupriavidus necator],381,46.59,98.92,367,4.65325e-105,324.324
+WP_021194457,MULTISPECIES: muconate/chloromuconate family cycloisomerase [Ralstonia],369,46.59,98.92,367,5.09646e-105,323.939
+WP_440476457,muconate/chloromuconate family cycloisomerase [Ralstonia sp.],369,46.59,98.92,367,5.55955e-105,323.939
+WP_006158669,muconate/chloromuconate family cycloisomerase [Cupriavidus basilensis],373,44.99,99.46,369,5.86389e-105,323.939
+WP_169340035,muconate/chloromuconate family cycloisomerase [Ralstonia insidiosa],369,46.59,98.92,367,5.99914e-105,323.939
+WP_178960991,muconate/chloromuconate family cycloisomerase [Ralstonia pickettii],369,47.41,98.92,367,7.87262e-105,323.553
+WP_027681474,muconate/chloromuconate family cycloisomerase [Ralstonia sp. UNC404CL21Col],369,46.87,98.92,367,7.87262e-105,323.553
+WP_316885872,muconate/chloromuconate family cycloisomerase [Ralstonia flatus],369,46.59,98.92,367,8.87263e-105,323.553
+WP_252692530,muconate/chloromuconate family cycloisomerase [Ralstonia mojiangensis],369,46.59,98.92,367,1.01089e-104,323.168
+WP_065854981,muconate/chloromuconate family cycloisomerase [Ralstonia pickettii],369,47.14,98.92,367,1.02194e-104,323.168
+WP_456806956,muconate/chloromuconate family cycloisomerase [Cupriavidus sp. CP313],381,46.59,98.92,367,1.14675e-104,323.553
+WP_316656288,muconate/chloromuconate family cycloisomerase [Ralstonia condita],369,46.87,98.92,367,1.20294e-104,323.168
+WP_037403125,MULTISPECIES: muconate/chloromuconate family cycloisomerase [unclassified Serratia (in: enterobacteria)],369,45.5,98.92,367,1.27013e-104,322.783
+WP_461795316,muconate cycloisomerase family protein [Lacisediminihabitans sp. FW035],379,44.32,99.73,370,1.29355e-104,323.168
+WP_064803448,muconate/chloromuconate family cycloisomerase [Ralstonia insidiosa],369,46.32,98.92,367,1.38553e-104,322.783
+WP_279787034,muconate cycloisomerase family protein [Pokkaliibacter sp. MBI-7],375,46.59,98.92,367,1.54173e-104,322.783
+WP_488698379,muconate/chloromuconate family cycloisomerase [Cupriavidus sp. 291-E7],374,45.78,98.92,367,1.6642e-104,322.783
+WP_216364387,muconate/chloromuconate family cycloisomerase [Pantoea coffeiphila],370,45.26,99.46,369,1.68452e-104,322.783
+WP_316677633,MULTISPECIES: muconate/chloromuconate family cycloisomerase [Ralstonia],369,46.32,98.92,367,1.72201e-104,322.783
