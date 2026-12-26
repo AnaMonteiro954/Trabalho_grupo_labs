@@ -1,0 +1,251 @@
+Accession,Description,Protein length,Identity (%),Query coverage (%),Alignment length,E-value,Bit score
+WP_011178386,"MULTISPECIES: chlorocatechol 1,2-dioxygenase [Burkholderiaceae]",255,100.0,100.0,255,0.0,529.25
+WP_063495246,"MULTISPECIES: chlorocatechol 1,2-dioxygenase [Paraburkholderia]",255,88.58,99.61,254,5.09512e-173,487.263
+WP_031358749,"chlorocatechol 1,2-dioxygenase [Caballeronia sordidicola]",255,88.19,99.61,254,3.12259e-168,474.937
+WP_395065505,"chlorocatechol 1,2-dioxygenase [Paraburkholderia silvatlantica]",255,86.61,99.61,254,4.16018e-165,467.233
+WP_238271646,"MULTISPECIES: chlorocatechol 1,2-dioxygenase [Paraburkholderia]",255,85.04,99.61,254,3.49493e-162,459.914
+WP_032490062,"MULTISPECIES: chlorocatechol 1,2-dioxygenase [Caballeronia]",255,83.46,99.61,254,8.78535e-159,451.055
+WP_458048714,"chlorocatechol 1,2-dioxygenase [Paraburkholderia strydomiana]",255,79.37,98.82,252,2.23864e-142,409.838
+WP_011178393,"MULTISPECIES: chlorocatechol 1,2-dioxygenase [Burkholderiaceae]",253,59.76,97.25,251,3.28904e-114,338.191
+WP_015061606,"chlorocatechol 1,2-dioxygenase [Ralstonia pickettii]",253,59.36,97.25,251,3.65362e-113,335.88
+WP_410480140,"chlorocatechol 1,2-dioxygenase [Pseudomonas sp. DCA-1]",260,62.4,98.04,250,1.36048e-112,334.339
+WP_023842711,"chlorocatechol 1,2-dioxygenase [Burkholderia sp. M701]",253,59.36,97.25,251,1.43487e-112,334.339
+WP_483735238,"chlorocatechol 1,2-dioxygenase [Cupriavidus sp. C2SS-8b]",253,59.36,97.25,251,3.08667e-112,333.183
+WP_374063828,"chlorocatechol 1,2-dioxygenase [Cupriavidus sp. DF5525]",260,61.6,98.04,250,1.13643e-111,332.028
+WP_088138667,"chlorocatechol 1,2-dioxygenase [Achromobacter xylosoxidans]",260,61.6,98.04,250,2.05178e-111,331.643
+WP_011489353,"MULTISPECIES: chlorocatechol 1,2-dioxygenase [Pseudomonadota]",260,61.6,98.04,250,2.3914e-111,331.257
+WP_020206961,"chlorocatechol 1,2-dioxygenase [Cupriavidus sp. WS]",260,62.0,98.04,250,3.54574e-111,330.872
+WP_268567934,"chlorocatechol 1,2-dioxygenase [Pandoraea sp. XJJ-1]",260,61.6,98.04,250,3.87007e-111,330.872
+WP_268567936,"chlorocatechol 1,2-dioxygenase [Pandoraea sp. XJJ-1]",260,61.6,98.04,250,4.0432e-111,330.872
+WP_012248463,"chlorocatechol 1,2-dioxygenase [Bordetella petrii]",260,61.2,98.04,250,5.25727e-111,330.487
+WP_274147365,"chlorocatechol 1,2-dioxygenase [Pseudomonas putida]",260,61.2,98.04,250,6.19486e-111,330.487
+WP_015061681,"MULTISPECIES: chlorocatechol 1,2-dioxygenase [Burkholderiales]",253,58.3,95.69,247,6.18896e-111,330.102
+WP_063599759,"MULTISPECIES: chlorocatechol 1,2-dioxygenase [Pseudomonadota]",260,61.6,98.04,250,1.43842e-110,329.331
+WP_011171698,"MULTISPECIES: chlorocatechol 1,2-dioxygenase [Burkholderiales]",253,58.17,97.25,251,1.42158e-110,328.946
+WP_031942826,"chlorocatechol 1,2-dioxygenase [Cupriavidus basilensis]",253,58.17,97.25,251,5.46069e-110,327.791
+WP_196995890,"chlorocatechol 1,2-dioxygenase [Diaphorobacter sp. JS3051]",260,60.4,98.04,250,1.06498e-109,327.02
+WP_032490141,"chlorocatechol 1,2-dioxygenase [Burkholderia cepacia]",253,58.3,95.69,247,2.61054e-109,325.865
+WP_011255152,"MULTISPECIES: chlorocatechol 1,2-dioxygenase [Burkholderiales]",251,57.77,98.43,251,2.18572e-105,315.849
+WP_012250645,"chlorocatechol 1,2-dioxygenase [Bordetella petrii]",251,57.37,98.43,251,9.56895e-105,314.309
+WP_172209404,"chlorocatechol 1,2-dioxygenase [Diaphorobacter sp. JS3050]",251,55.78,98.43,251,2.77409e-101,305.449
+WP_257551677,"chlorocatechol 1,2-dioxygenase [Sphingopyxis sp. DBS4]",255,53.28,95.69,244,6.15452e-93,284.648
+WP_013040396,MULTISPECIES: dioxygenase family protein [Sphingobium],251,52.85,96.47,246,2.20254e-92,283.108
+WP_025160782,MULTISPECIES: dioxygenase family protein [Sphingobium],249,52.03,96.47,246,3.67466e-92,282.337
+WP_025771934,dioxygenase family protein [Sphingobium indicum],249,52.44,96.47,246,3.9236e-92,282.337
+WP_329628721,"chlorocatechol 1,2-dioxygenase [Sphingopyxis sp.]",255,53.31,94.9,242,5.4698e-92,281.952
+WP_037466882,"MULTISPECIES: chlorocatechol 1,2-dioxygenase [Sphingobium]",255,53.31,94.9,242,1.01942e-91,281.567
+WP_020997466,"chlorocatechol 1,2-dioxygenase [Sphingomonas sp. ERG5]",255,52.89,94.9,242,1.83864e-91,280.796
+WP_372236860,"chlorocatechol 1,2-dioxygenase [Sphingopyxis sp. KK2]",269,53.31,94.9,242,2.68592e-91,280.796
+WP_235364645,"chlorocatechol 1,2-dioxygenase [Sphingomonas sp. ERG5]",293,52.89,94.9,242,5.60761e-91,280.796
+WP_407695236,"chlorocatechol 1,2-dioxygenase [Sphingobium herbicidovorans]",269,52.46,95.69,244,1.32222e-90,279.256
+WP_236036512,"chlorocatechol 1,2-dioxygenase [Rhizorhabdus histidinilytica]",293,51.65,94.9,242,9.5602e-90,277.715
+WP_121938853,dioxygenase family protein [Eilatimonas milleporae],249,52.02,96.86,248,7.12051e-89,273.863
+WP_231568029,"chlorocatechol 1,2-dioxygenase [Sphingobium herbicidovorans]",247,53.45,90.98,232,2.52426e-88,272.322
+WP_072598894,"MULTISPECIES: chlorocatechol 1,2-dioxygenase [Sphingomonadales]",257,51.42,96.08,247,1.43943e-87,270.781
+WP_472697601,dioxygenase family protein [Parasphingorhabdus sp. W113],250,48.58,96.08,247,2.37118e-87,270.011
+WP_257551893,"MULTISPECIES: chlorocatechol 1,2-dioxygenase [Sphingomonadales]",257,51.42,96.08,247,1.77207e-86,268.085
+WP_317154186,"chlorocatechol 1,2-dioxygenase [Sphingopyxis indica]",257,49.79,94.51,243,4.93908e-83,259.61
+WP_223975749,dioxygenase family protein [Bradyrhizobium sp. RD5-C2],249,47.97,96.47,246,6.20449e-83,258.84
+WP_464033317,dioxygenase family protein [Afipia dichlorophenoxyacetatis],249,47.39,97.65,249,9.49548e-83,258.455
+WP_048664361,MULTISPECIES: dioxygenase family protein [Vibrio],251,45.75,96.08,247,1.09461e-82,258.455
+WP_048667508,MULTISPECIES: dioxygenase family protein [Vibrio],251,45.75,96.08,247,1.34675e-82,258.07
+WP_048618008,MULTISPECIES: dioxygenase family protein [Vibrio],251,45.34,96.08,247,6.99403e-82,256.144
+WP_040589132,dioxygenase family protein [Sphingopyxis sp. MC1],256,46.43,98.82,252,1.40594e-81,255.758
+WP_079640147,"chlorocatechol 1,2-dioxygenase [Sphingopyxis flava]",257,48.21,98.04,251,1.43689e-81,255.758
+WP_021224463,MULTISPECIES: dioxygenase family protein [Sphingobium],257,47.81,98.04,251,1.78712e-81,255.373
+WP_047806098,dioxygenase family protein [Pelagerythrobacter marensis],260,46.69,98.82,257,1.70367e-79,250.366
+WP_246263205,dioxygenase family protein [Parasphingopyxis algicola],259,47.47,98.82,257,3.49928e-79,249.595
+WP_300597782,dioxygenase family protein [Erythrobacter sp.],261,48.81,95.69,252,4.79739e-79,249.595
+WP_209046914,dioxygenase family protein [Rhizorhabdus histidinilytica],254,45.28,99.61,254,6.66573e-79,248.825
+WP_029994301,MULTISPECIES: dioxygenase family protein [Rhizorhabdus],257,46.22,98.43,251,7.1893e-79,248.825
+WP_458836305,dioxygenase family protein [Rhizorhabdus wittichii],257,46.22,98.43,251,9.64974e-79,248.44
+WP_317082177,dioxygenase family protein [Alterisphingorhabdus coralli],260,46.36,98.82,261,2.33104e-78,247.669
+WP_183832760,"chlorocatechol 1,2-dioxygenase [Aquamicrobium lusatiense]",258,47.45,99.22,255,2.51039e-77,244.973
+WP_084394776,dioxygenase family protein [Henriciella pelagia],257,45.88,98.82,255,1.18028e-76,243.047
+WP_370372452,dioxygenase family protein [Henriciella pelagia],257,45.49,98.82,255,1.43605e-76,243.047
+WP_474515127,dioxygenase family protein [Henriciella pelagia],257,45.49,98.82,255,3.1815e-76,242.276
+WP_370234016,MULTISPECIES: dioxygenase family protein [Henriciella],257,45.1,98.82,255,1.5111e-75,240.35
+WP_409927951,"chlorocatechol 1,2-dioxygenase [Paracoccus sp. P2]",258,46.77,96.47,248,1.03859e-74,238.424
+WP_068673263,MULTISPECIES: dioxygenase family protein [Comamonadaceae],248,44.58,96.86,249,5.36672e-72,231.106
+WP_074204617,dioxygenase family protein [Parasphingorhabdus marina],259,42.41,98.82,257,2.46903e-71,229.565
+WP_414954388,dioxygenase family protein [Caballeronia eucalypticola],248,43.55,96.47,248,1.73097e-70,227.254
+WP_464038122,dioxygenase family protein [Afipia dichlorophenoxyacetatis],256,43.92,98.82,255,8.69802e-70,225.713
+WP_107395957,dioxygenase family protein [Edaphosphingomonas fennica],259,42.29,98.04,253,9.87896e-70,225.713
+WP_125326231,"chlorocatechol 1,2-dioxygenase [Tabrizicola piscis]",259,42.86,97.25,252,2.54563e-69,224.557
+WP_102776360,MULTISPECIES: dioxygenase family protein [Burkholderiales],248,43.78,96.86,249,3.56918e-69,223.787
+WP_176869381,dioxygenase family protein [Parasphingopyxis algicola],264,45.93,95.69,246,5.59705e-69,223.787
+WP_346814342,dioxygenase family protein [Cupriavidus sp. DL-D2],248,43.78,96.86,249,5.0015e-69,223.402
+WP_053281481,dioxygenase family protein [Comamonas testosteroni],248,43.78,96.86,249,5.11156e-69,223.402
+WP_299775073,"chlorocatechol 1,2-dioxygenase [uncultured Tateyamaria sp.]",259,44.36,99.22,257,6.48804e-69,223.402
+WP_116120961,dioxygenase family protein [Paraburkholderia sp. BL6669N2],248,42.17,96.86,249,2.38103e-67,219.164
+WP_121308853,dioxygenase family protein [Paraburkholderia sp. BL17N1],248,42.17,96.86,249,3.37255e-67,218.779
+WP_015060619,MULTISPECIES: dioxygenase family protein [Comamonadaceae],248,41.13,96.47,248,5.59668e-65,213.001
+WP_298937240,dioxygenase family protein [uncultured Ruegeria sp.],258,41.83,96.86,251,1.92429e-64,212.231
+WP_303912017,"catechol 1,2-dioxygenase [Dietzia timorensis]",287,39.92,95.29,248,3.38348e-57,194.512
+WP_345400238,dioxygenase family protein [Haloechinothrix salitolerans],271,42.36,88.24,229,8.13774e-56,190.66
+WP_253857988,"catechol 1,2-dioxygenase [Prauserella alba]",284,39.92,96.08,248,1.35298e-55,190.274
+WP_344970558,dioxygenase family protein [Salinactinospora qingdaonensis],273,41.63,90.2,233,1.17106e-54,187.578
+WP_399120938,"catechol 1,2-dioxygenase [Streptomyces sp. NPDC050548]",284,40.8,96.47,250,1.42888e-54,187.578
+WP_092257692,"catechol 1,2-dioxygenase [Corynebacterium cystitidis]",287,37.2,95.69,250,1.89151e-54,187.578
+WP_067471469,"catechol 1,2-dioxygenase [Dietzia timorensis]",287,38.71,95.29,248,3.21202e-54,186.808
+WP_116574592,"catechol 1,2-dioxygenase [Nocardioides gansuensis]",283,38.71,96.08,248,4.41407e-54,186.422
+WP_393153919,"catechol 1,2-dioxygenase [Kribbella sp. NPDC049174]",281,39.11,95.69,248,9.68439e-54,185.652
+WP_356141913,"catechol 1,2-dioxygenase [Streptomyces sp. NPDC005485]",284,38.55,96.08,249,1.44356e-53,185.267
+WP_266492813,"catechol 1,2-dioxygenase [Streptomyces sp. NBC_00878]",298,40.53,88.24,227,1.76568e-53,185.267
+WP_383382172,"catechol 1,2-dioxygenase [Streptomyces sp. NPDC057199]",284,39.36,96.08,249,2.42473e-53,184.496
+WP_031364946,dioxygenase family protein [Caballeronia sordidicola],251,39.43,95.29,246,5.19221e-53,182.57
+WP_394280923,"catechol 1,2-dioxygenase [Corynebacterium sp.]",287,37.9,92.16,248,1.48629e-52,182.57
+WP_154077572,"catechol 1,2-dioxygenase [Allosaccharopolyspora coralli]",284,38.87,95.69,247,1.55425e-52,182.57
+WP_456209937,"catechol 1,2-dioxygenase [Streptomyces sp. LZ34]",284,39.6,96.47,250,1.7885e-52,182.57
+WP_443236992,"catechol 1,2-dioxygenase [Streptomyces sp. 4N124]",284,39.6,96.47,250,1.88773e-52,182.185
+WP_390370649,dioxygenase family protein [Umezawaea sp. NPDC059074],257,39.22,96.47,255,1.8683e-52,181.415
+WP_381175142,"MULTISPECIES: catechol 1,2-dioxygenase [Streptomyces]",284,40.09,88.24,227,3.64754e-52,181.415
+WP_363301800,"catechol 1,2-dioxygenase [Streptomyces sp. NPDC050625]",284,39.65,88.24,227,3.89166e-52,181.415
+WP_399861071,"catechol 1,2-dioxygenase [Streptomyces sp. NPDC052042]",285,38.87,95.69,247,4.50795e-52,181.415
+WP_159149220,"catechol 1,2-dioxygenase, partial [Dietzia lutea]",284,37.2,96.08,250,5.7403e-52,181.03
+WP_108846973,"catechol 1,2-dioxygenase [Dietzia lutea]",288,37.2,96.08,250,7.15692e-52,181.03
+WP_108848763,"catechol 1,2-dioxygenase [Dietzia lutea]",288,37.2,96.08,250,6.70817e-52,181.03
+WP_114593261,dioxygenase family protein [Euzebya pacifica],268,40.43,88.24,230,5.54195e-52,180.644
+WP_032492675,MULTISPECIES: dioxygenase family protein [Rhodococcus],254,37.33,87.45,225,3.34653e-52,180.644
+WP_319027544,"catechol 1,2-dioxygenase [Dietzia sp. PP-33]",293,38.55,95.69,249,9.26854e-52,180.644
+WP_458748696,"catechol 1,2-dioxygenase [Corynebacterium sp. S7]",289,36.95,95.29,249,1.01743e-51,180.644
+WP_018582152,"catechol 1,2-dioxygenase [Corynebacterium pilosum]",287,37.35,95.29,249,1.10681e-51,180.259
+WP_450131730,"catechol 1,2-dioxygenase [Saccharopolyspora sp. NPDC002376]",283,38.55,96.08,249,1.07814e-51,180.259
+WP_281456533,"catechol 1,2-dioxygenase [Saccharopolyspora ipomoeae]",284,37.75,96.47,249,1.14548e-51,180.259
+WP_107748158,"catechol 1,2-dioxygenase [Dietzia psychralcaliphila]",293,38.55,95.69,249,1.53883e-51,180.259
+WP_018296252,"catechol 1,2-dioxygenase [Corynebacterium lubricantis]",289,36.95,95.29,249,1.56656e-51,180.259
+WP_344725090,dioxygenase family protein [Pseudonocardia yunnanensis],263,37.93,98.82,261,8.14657e-52,179.874
+WP_200072247,"MULTISPECIES: catechol 1,2-dioxygenase [Saccharopolyspora]",278,37.65,96.08,247,1.41057e-51,179.874
+WP_359396804,"catechol 1,2-dioxygenase [Streptomyces sp. NPDC005708]",283,38.96,96.08,249,1.79066e-51,179.874
+WP_182640573,"catechol 1,2-dioxygenase [Dietzia sp. CW19]",293,38.15,95.69,249,2.08137e-51,179.874
+WP_406897474,"catechol 1,2-dioxygenase [Dietzia sp. 179-F 9C3 NHS]",288,37.2,96.08,250,2.75748e-51,179.489
+WP_319030108,"MULTISPECIES: catechol 1,2-dioxygenase [Dietzia]",288,36.95,95.69,249,3.10494e-51,179.489
+WP_165259381,"catechol 1,2-dioxygenase [Streptomyces scabichelini]",284,38.96,96.08,249,3.12546e-51,179.104
+WP_469724765,"catechol 1,2-dioxygenase [Streptomyces sp. NPDC050806]",287,36.14,96.47,249,3.66646e-51,179.104
+WP_482135276,"MULTISPECIES: catechol 1,2-dioxygenase [unclassified Williamsia]",284,38.15,96.08,249,3.33453e-51,179.104
+WP_156231492,"catechol 1,2-dioxygenase [Corynebacterium occultum]",284,36.95,95.29,249,3.55758e-51,179.104
+WP_295140105,"catechol 1,2-dioxygenase [Saccharopolyspora sp.]",280,38.4,96.08,250,4.44172e-51,178.718
+WP_451988108,dioxygenase family protein [Amycolatopsis sp. NPDC004378],272,41.88,88.24,234,3.2467e-51,178.718
+WP_162938509,dioxygenase family protein [Mycobacterium kyogaense],252,39.65,88.24,227,2.80689e-51,178.333
+WP_354869052,dioxygenase family protein [Amycolatopsis sp. NPDC005232],257,37.01,96.08,254,3.54089e-51,178.333
+WP_378925721,"MULTISPECIES: catechol 1,2-dioxygenase [unclassified Nocardia]",279,37.1,96.08,248,5.30106e-51,178.333
+WP_378755569,"catechol 1,2-dioxygenase [Nocardia sp. NPDC058499]",282,38.15,96.08,249,6.85597e-51,178.333
+WP_009154632,"catechol 1,2-dioxygenase [Saccharomonospora marina]",284,39.11,96.08,248,6.30278e-51,178.333
+WP_317470669,"catechol 1,2-dioxygenase [Dietzia maris]",288,36.8,96.08,250,6.60696e-51,178.333
+WP_159148429,"MULTISPECIES: catechol 1,2-dioxygenase [Dietzia]",288,36.8,96.08,250,6.75104e-51,178.333
+WP_280426529,"catechol 1,2-dioxygenase [Nocardia carnea]",282,38.15,96.08,249,7.47415e-51,178.333
+WP_464216477,dioxygenase family protein [Allocellulophaga tsushimaensis],253,38.16,88.63,228,4.17469e-51,177.948
+WP_361384098,"catechol 1,2-dioxygenase [Streptomyces sp. NPDC046925]",284,38.4,96.47,250,8.90184e-51,177.948
+WP_314037893,"catechol 1,2-dioxygenase [Dietzia sp. CH92]",288,36.8,96.08,250,1.24844e-50,177.948
+WP_132192401,"MULTISPECIES: catechol 1,2-dioxygenase [Kribbella]",283,38.46,95.29,247,1.14588e-50,177.563
+WP_185062540,"catechol 1,2-dioxygenase [Actinospineispora eucalypti]",283,36.76,96.47,253,1.18358e-50,177.563
+WP_390829815,"catechol 1,2-dioxygenase [Streptomyces sp. NPDC001292]",284,38.15,96.08,249,1.20413e-50,177.563
+WP_296151548,MULTISPECIES: dioxygenase family protein [unclassified Pseudonocardia],282,38.4,96.47,250,1.26821e-50,177.563
+WP_326731524,"catechol 1,2-dioxygenase [Streptomyces phaeochromogenes]",286,39.2,96.47,250,1.28716e-50,177.563
+WP_465700470,"catechol 1,2-dioxygenase [Kribbella sp. NPDC031520]",281,38.71,96.08,248,1.34427e-50,177.563
+WP_459144494,"catechol 1,2-dioxygenase [Pseudonocardia autotrophica]",285,38.25,96.47,251,1.40941e-50,177.563
+WP_280419118,"catechol 1,2-dioxygenase [Nocardia carnea]",282,39.36,93.33,249,1.475e-50,177.563
+WP_007628974,"catechol 1,2-dioxygenase [Dietzia sp. E1]",288,36.4,96.08,250,1.61725e-50,177.563
+WP_437424319,"catechol 1,2-dioxygenase [Williamsia muralis]",284,37.2,96.08,250,1.54324e-50,177.563
+WP_495410266,"catechol 1,2-dioxygenase [Geodermatophilus sp. SMS 5-13]",290,38.19,98.43,254,1.76583e-50,177.563
+WP_291080777,"catechol 1,2-dioxygenase [Dietzia sp. UBA5065]",288,37.7,96.86,252,1.76297e-50,177.563
+WP_182610545,"catechol 1,2-dioxygenase [Dietzia sp. B19]",293,38.0,96.08,250,1.81798e-50,177.563
+WP_317568239,"catechol 1,2-dioxygenase [Rhodococcus jostii]",280,37.35,96.08,249,1.63944e-50,177.178
+WP_031464441,"catechol 1,2-dioxygenase [Sciscionella sediminilitoris]",282,38.55,96.08,249,1.52353e-50,177.178
+WP_153342302,"catechol 1,2-dioxygenase [Nocardia aurantia]",280,37.1,96.08,248,1.44032e-50,177.178
+WP_426822765,"catechol 1,2-dioxygenase [Corynebacterium halotolerans]",284,37.35,95.29,249,2.11005e-50,177.178
+WP_098513146,"catechol 1,2-dioxygenase [Amycolatopsis sulphurea]",282,38.0,96.47,250,1.75293e-50,177.178
+WP_247207707,"catechol 1,2-dioxygenase [Williamsia sp. DF01-3]",284,37.2,96.08,250,1.61129e-50,177.178
+WP_362030582,"MULTISPECIES: catechol 1,2-dioxygenase [unclassified Streptomyces]",285,37.1,96.08,248,1.84567e-50,177.178
+WP_072700662,"catechol 1,2-dioxygenase [Rhodococcus coprophilus]",283,37.45,95.69,251,1.86202e-50,177.178
+WP_346270454,"catechol 1,2-dioxygenase [Pseudonocardia sp.]",283,37.55,96.47,253,1.96522e-50,177.178
+WP_357391036,dioxygenase family protein [Nocardia sp. NPDC046473],283,38.31,96.08,248,1.92327e-50,177.178
+WP_120286326,"MULTISPECIES: catechol 1,2-dioxygenase [Dietzia]",288,36.55,95.69,249,1.92181e-50,177.178
+WP_182659240,"MULTISPECIES: catechol 1,2-dioxygenase [Dietzia]",293,36.8,96.08,250,2.53928e-50,177.178
+WP_023957143,"MULTISPECIES: catechol 1,2-dioxygenase [Williamsia]",284,36.8,96.08,250,2.04287e-50,177.178
+WP_433286992,dioxygenase family protein [Pseudonocardia sp. CA-142604],260,39.13,88.24,230,1.33885e-50,176.792
+WP_462419627,dioxygenase family protein [Salinicoccus sp. Marseille-QA3875],264,35.34,95.29,249,1.76647e-50,176.792
+WP_361187244,"catechol 1,2-dioxygenase [Streptomyces sp. NPDC046853]",284,38.4,96.47,250,2.45402e-50,176.792
+WP_355473254,"catechol 1,2-dioxygenase [Kribbella sp. NPDC003557]",281,38.46,95.29,247,2.38145e-50,176.792
+WP_329316420,"catechol 1,2-dioxygenase [Streptomyces sp. NBC_01262]",286,38.55,96.08,249,2.48523e-50,176.792
+WP_093837581,dioxygenase family protein [Streptomyces aidingensis],268,41.48,88.24,229,1.79721e-50,176.792
+WP_182616096,"MULTISPECIES: catechol 1,2-dioxygenase [Dietzia]",293,37.75,95.69,249,3.39701e-50,176.792
+WP_457537700,"catechol 1,2-dioxygenase [Williamsia sp. R60]",284,37.35,96.08,249,2.50754e-50,176.792
+WP_097273014,"catechol 1,2-dioxygenase [Streptomyces sp. TLI_55]",289,40.09,88.24,227,2.97658e-50,176.792
+WP_154830464,"MULTISPECIES: catechol 1,2-dioxygenase [Dietzia]",288,36.55,95.69,249,3.0555e-50,176.792
+WP_260486812,"MULTISPECIES: catechol 1,2-dioxygenase [unclassified Dietzia]",288,36.55,95.69,249,3.47756e-50,176.792
+WP_356484256,"catechol 1,2-dioxygenase [Streptomyces sp. NPDC006510]",285,36.84,95.69,247,3.26899e-50,176.792
+WP_457014048,"catechol 1,2-dioxygenase [Geodermatophilus sp. SYSU D01186]",307,37.8,98.43,254,4.51688e-50,176.792
+WP_065493674,"chlorocatechol 1,2-dioxygenase [Rhodococcus opacus]",257,35.97,95.69,253,1.79212e-50,176.407
+WP_401704020,"catechol 1,2-dioxygenase [Streptomyces sp. NPDC090075]",284,38.71,95.69,248,4.16298e-50,176.407
+WP_116045935,"catechol 1,2-dioxygenase [Amycolatopsis palatopharyngis]",283,37.9,96.08,248,3.55692e-50,176.407
+WP_190179433,"catechol 1,2-dioxygenase [Streptomyces naganishii]",284,37.6,96.47,250,3.57955e-50,176.407
+WP_456851057,"catechol 1,2-dioxygenase [Geodermatophilus sp. SYSU D00742]",290,37.8,98.43,254,4.13847e-50,176.407
+WP_478217626,"catechol 1,2-dioxygenase [Dietzia maris]",288,36.8,96.08,250,4.22241e-50,176.407
+WP_376411419,"MULTISPECIES: catechol 1,2-dioxygenase [unclassified Streptomyces]",284,37.6,96.47,250,4.16298e-50,176.407
+WP_020109559,"catechol 1,2-dioxygenase [Nocardia sp. 348MFTsu5.1]",284,37.35,96.08,249,4.25375e-50,176.407
+WP_218477037,dioxygenase family protein [Nocardia iowensis],283,38.71,96.08,248,3.29824e-50,176.407
+WP_145743492,"catechol 1,2-dioxygenase [Saccharopolyspora dendranthemae]",308,38.0,96.86,250,6.98514e-50,176.407
+WP_456924182,"catechol 1,2-dioxygenase [Geodermatophilus sp. SYSU D00705]",307,37.8,98.43,254,6.8731e-50,176.407
+WP_379628972,dioxygenase family protein [Pseudonocardia sp. GCM10023141],257,38.05,87.84,226,2.7914e-50,176.022
+WP_096905788,"MULTISPECIES: catechol 1,2-dioxygenase [Dietzia]",288,36.55,95.69,249,5.12674e-50,176.022
+WP_103340774,"catechol 1,2-dioxygenase [Amycolatopsis sp. CA-126428]",281,38.15,96.47,249,5.34847e-50,176.022
+WP_341333977,"catechol 1,2-dioxygenase [Pseudonocardia sp. T1-2H]",283,37.15,96.47,253,5.47572e-50,176.022
+WP_283333848,"MULTISPECIES: catechol 1,2-dioxygenase [unclassified Rhodococcus (in: high G+C Gram-positive bacteria)]",280,36.95,96.08,249,5.25723e-50,176.022
+WP_465690859,"catechol 1,2-dioxygenase [Kribbella sp. NPDC020701]",281,38.96,96.08,249,5.34847e-50,176.022
+WP_360116585,"catechol 1,2-dioxygenase [Streptomyces sp. NPDC006971]",285,37.5,96.08,248,5.78945e-50,176.022
+WP_297495541,"catechol 1,2-dioxygenase [Pseudonocardia sp.]",283,37.65,95.69,247,5.77911e-50,176.022
+WP_139712005,"catechol 1,2-dioxygenase [Streptomyces sp. NP160]",293,39.27,95.69,247,6.48515e-50,176.022
+WP_465562208,"catechol 1,2-dioxygenase [Kribbella sp. NPDC104740]",283,36.69,96.08,248,5.59512e-50,176.022
+WP_525968840,"catechol 1,2-dioxygenase [Streptomyces sp. WS50923]",285,37.1,95.69,248,5.54504e-50,176.022
+WP_206809283,"catechol 1,2-dioxygenase [Amycolatopsis sp. 195334CR]",281,38.31,96.08,248,6.2878e-50,175.637
+WP_449752551,"catechol 1,2-dioxygenase [Gordonia sp. NPDC003376]",280,36.0,96.08,250,5.73109e-50,175.637
+WP_213571050,dioxygenase family protein [Rhodococcus sp. USK13],276,38.16,88.24,228,5.76765e-50,175.637
+WP_156232948,"catechol 1,2-dioxygenase [Corynebacterium occultum]",284,35.74,95.29,249,7.61521e-50,175.637
+WP_387349899,"catechol 1,2-dioxygenase [Streptomyces sp. NPDC127033]",284,36.8,96.47,250,6.47788e-50,175.637
+WP_350278373,"catechol 1,2-dioxygenase [Kribbella eucommiae]",281,38.87,95.29,247,6.63622e-50,175.637
+WP_404204523,"catechol 1,2-dioxygenase [Streptomyces sp. NPDC101225]",284,37.9,95.69,248,6.54812e-50,175.637
+WP_369032654,"MULTISPECIES: catechol 1,2-dioxygenase [Streptomyces]",284,40.53,88.24,227,6.69088e-50,175.637
+WP_430949482,"catechol 1,2-dioxygenase [Rhodococcus sp. 24CO]",279,37.1,96.08,248,6.91466e-50,175.637
+WP_268091874,"catechol 1,2-dioxygenase [Dietzia sp. SL131]",288,36.55,95.69,249,7.31721e-50,175.637
+WP_325769307,"catechol 1,2-dioxygenase [Dietzia kunjamensis]",288,36.55,95.69,249,7.31721e-50,175.637
+WP_283465339,"MULTISPECIES: catechol 1,2-dioxygenase [Dietzia]",288,36.55,95.69,249,8.5092e-50,175.637
+WP_193903996,"catechol 1,2-dioxygenase [Rhodococcus pyridinivorans]",283,35.6,95.69,250,7.64958e-50,175.637
+WP_491931144,"catechol 1,2-dioxygenase [Rhodococcus sp. G6(2025)]",280,36.95,96.08,249,7.75197e-50,175.637
+WP_457695289,"catechol 1,2-dioxygenase [Streptomyces sp. 900105755]",289,39.21,88.24,227,7.939e-50,175.637
+WP_214366106,"catechol 1,2-dioxygenase [Pseudonocardia mahuensis]",284,38.71,96.08,248,8.66721e-50,175.637
+WP_164260852,"catechol 1,2-dioxygenase [Streptomyces sp. SID10853]",295,38.4,96.47,250,1.1246e-49,175.637
+WP_141858682,"catechol 1,2-dioxygenase [Kribbella jejuensis]",281,38.96,96.08,249,8.69017e-50,175.252
+WP_360371343,"catechol 1,2-dioxygenase [Kribbella sp. NPDC026596]",281,38.96,96.08,249,8.59695e-50,175.252
+WP_084922562,"catechol 1,2-dioxygenase [Rhodococcus (subgen. Prescottella) equi]",281,37.1,96.08,248,1.13796e-49,175.252
+WP_060888419,"catechol 1,2-dioxygenase [Streptomyces caniscabiei]",284,37.9,95.69,248,9.5505e-50,175.252
+WP_176170443,"catechol 1,2-dioxygenase [Amycolatopsis sp. Hca4]",281,37.9,96.08,248,9.57602e-50,175.252
+WP_033233580,"MULTISPECIES: catechol 1,2-dioxygenase [Rhodococcus]",279,36.69,96.08,248,9.55695e-50,175.252
+WP_410363915,"catechol 1,2-dioxygenase [Streptomyces sp. 5K101]",284,38.25,96.47,251,1.07532e-49,175.252
+WP_443377878,"catechol 1,2-dioxygenase [Corynebacterium sp. A21]",284,35.74,95.29,249,1.04109e-49,175.252
+WP_130288239,"catechol 1,2-dioxygenase [Pseudonocardia sediminis]",283,36.29,96.08,248,1.09191e-49,175.252
+WP_396385915,"MULTISPECIES: catechol 1,2-dioxygenase [unclassified Kribbella]",281,39.36,96.08,249,1.02162e-49,175.252
+WP_432915809,"catechol 1,2-dioxygenase [Nocardia sp. CA-290969]",282,37.35,96.08,249,1.18283e-49,175.252
+WP_114452090,"catechol 1,2-dioxygenase [Halopolyspora algeriensis]",285,38.15,96.08,249,1.1176e-49,175.252
+WP_092805852,dioxygenase family protein [Klenkia marina],304,38.87,95.69,247,1.8799e-49,175.252
+WP_334025100,dioxygenase family protein [Nocardia terpenica],256,38.71,96.08,248,6.36883e-50,174.866
+WP_428497629,dioxygenase family protein [Pseudonocardia sp.],284,37.9,95.69,248,1.408e-49,174.866
+WP_030618159,"catechol 1,2-dioxygenase [Streptomyces fulvoviolaceus]",284,38.15,96.08,249,1.37796e-49,174.866
+WP_424866433,"catechol 1,2-dioxygenase [Streptomyces sp. SAI-229]",284,37.6,96.47,250,1.42326e-49,174.866
+WP_084838983,"catechol 1,2-dioxygenase [Williamsia sp. 1138]",284,38.15,96.08,249,1.33411e-49,174.866
+WP_380102396,"catechol 1,2-dioxygenase [Kribbella qitaiheensis]",283,37.65,95.29,247,1.6098e-49,174.866
+WP_389628834,"catechol 1,2-dioxygenase [Streptomyces sp. NPDC058256]",284,37.6,96.08,250,1.42326e-49,174.866
+WP_105415497,"catechol 1,2-dioxygenase [Rhodococcus opacus]",280,36.55,96.08,249,1.4491e-49,174.866
+WP_169594892,"catechol 1,2-dioxygenase [Antrihabitans stalactiti]",280,36.95,96.08,249,1.4491e-49,174.866
+WP_410949231,"catechol 1,2-dioxygenase [Pseudonocardia nantongensis]",282,37.75,95.69,249,1.48345e-49,174.866
+WP_391672988,MULTISPECIES: dioxygenase family protein [unclassified Streptomyces],285,37.1,96.08,248,1.51142e-49,174.866
+WP_331882389,"catechol 1,2-dioxygenase [Williamsia sp.]",284,38.15,96.08,249,1.58529e-49,174.866
+WP_363298983,"catechol 1,2-dioxygenase [Streptomyces sp. NPDC050625]",283,37.6,96.47,250,1.46092e-49,174.866
+WP_351955306,"catechol 1,2-dioxygenase [Streptomyces sp. 900105755]",289,39.21,88.24,227,1.8402e-49,174.866
+WP_074850498,"catechol 1,2-dioxygenase [Gordonia westfalica]",292,35.34,95.69,249,1.75609e-49,174.866
+WP_269529097,"catechol 1,2-dioxygenase [Dietzia kunjamensis]",288,36.55,95.69,249,1.82914e-49,174.866
+WP_385269090,"catechol 1,2-dioxygenase [Streptomyces sp. NPDC059866]",284,38.4,96.47,250,1.7849e-49,174.866
+WP_106181284,dioxygenase family protein [Prauserella shujinwangii],253,36.8,96.47,250,9.81016e-50,174.481
+WP_182624535,"catechol 1,2-dioxygenase [Rhodococcus opacus]",280,36.55,96.08,249,1.64932e-49,174.481
+WP_405845165,"catechol 1,2-dioxygenase [Streptomyces sp. NBC_01518]",284,38.0,96.08,250,1.80425e-49,174.481
+WP_110468779,"catechol 1,2-dioxygenase [Williamsia limnetica]",284,37.75,96.08,249,1.94568e-49,174.481

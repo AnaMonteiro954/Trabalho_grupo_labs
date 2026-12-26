@@ -1,0 +1,191 @@
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Sep 29 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    Nicole (AVX2, FMA3, 2 GB RAM)
+Command: iqtree3 -s results/tfdC_msa_trim.fasta -m MFP -B 1000 --alrt 1000 -T AUTO --prefix results/tfdC_ml
+Seed:    619726 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sat Dec 26 12:20:50 2026
+Kernel:  AVX+FMA - auto-detect threads (12 CPU cores detected)
+
+Reading alignment file results/tfdC_msa_trim.fasta ... Fasta format detected
+Reading fasta file: done in 0.0020299 secs using 14.24% CPU
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.0012641 secs using 332.4% CPU
+Alignment has 39 sequences with 255 columns, 227 distinct patterns
+189 parsimony-informative, 24 singleton sites, 42 constant sites
+              Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 0.025187 secs using 941% CPU
+   1  P0A396          0.00%    passed     99.96%
+   2  WP_063495246    0.00%    passed     96.88%
+   3  WP_031358749    0.00%    passed     99.99%
+   4  WP_395065505    0.00%    passed     99.46%
+   5  WP_238271646    0.00%    passed     99.93%
+   6  WP_032490062    0.00%    passed     99.88%
+   7  WP_458048714    0.00%    passed     99.98%
+   8  WP_011178393    2.35%    passed     90.73%
+   9  WP_015061606    2.35%    passed     97.91%
+  10  WP_410480140    0.00%    passed     99.93%
+  11  WP_023842711    2.35%    passed     98.71%
+  12  WP_483735238    2.35%    passed     99.47%
+  13  WP_374063828    0.00%    passed     99.92%
+  14  WP_088138667    0.00%    passed     99.89%
+  15  WP_011489353    0.00%    passed     99.50%
+  16  WP_020206961    0.00%    passed     99.64%
+  17  WP_268567934    0.00%    passed     99.78%
+  18  WP_268567936    0.00%    passed     99.78%
+  19  WP_012248463    0.00%    passed     99.52%
+  20  WP_274147365    0.00%    passed     99.82%
+  21  WP_015061681    2.35%    passed     95.57%
+  22  WP_063599759    0.00%    passed     99.80%
+  23  WP_011171698    2.35%    passed     99.53%
+  24  WP_031942826    2.35%    passed     99.74%
+  25  WP_196995890    0.00%    passed     99.97%
+  26  WP_032490141    2.35%    passed     99.16%
+  27  WP_011255152    1.57%    passed     95.30%
+  28  WP_012250645    1.57%    passed     87.86%
+  29  WP_172209404    1.57%    passed     95.09%
+  30  WP_257551677    0.00%    passed     89.45%
+  31  WP_013040396    2.75%    passed     91.08%
+  32  WP_020997466    0.00%    passed     83.97%
+  33  WP_236036512    0.00%    passed     88.01%
+  34  WP_121938853    2.75%    passed     99.19%
+  35  WP_072598894    0.39%    passed     39.35%
+  36  WP_472697601    2.75%    failed      4.86%
+  37  WP_223975749    2.35%    passed     79.55%
+  38  WP_464033317    2.35%    passed     18.22%
+  39  WP_048664361    2.35%    passed     11.53%
+****  TOTAL           1.01%  1 sequences failed composition chi2 test (p-value<5%; df=19)
+NOTE: WP_268567936 is identical to WP_268567934 but kept for subsequent analysis
+Checking for duplicate sequences: done in 0.00424004 secs using 1622% CPU
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.034 seconds
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+26 trees examined
+Threads: 1 / Time: 12.100 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -10467
+Threads: 2 / Time: 7.540 sec / Speedup: 1.605 / Efficiency: 80% / LogL: -10467
+Threads: 3 / Time: 6.382 sec / Speedup: 1.896 / Efficiency: 63% / LogL: -10467
+Threads: 4 / Time: 4.943 sec / Speedup: 2.448 / Efficiency: 61% / LogL: -10467
+Threads: 5 / Time: 4.487 sec / Speedup: 2.697 / Efficiency: 54% / LogL: -10467
+Threads: 6 / Time: 4.358 sec / Speedup: 2.777 / Efficiency: 46% / LogL: -10467
+Determining AUTO threadcount: done in 39.8228 secs using 286.5% CPU
+BEST NUMBER OF THREADS: 5
+
+Perform fast likelihood tree search using LG+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -5997.433
+Optimal log-likelihood: -5997.418
+Proportion of invariable sites: 0.066
+Gamma shape alpha: 1.330
+Parameters optimization took 1 rounds (0.065 sec)
+Time for fast ML tree search: 0.650 seconds
+
+NOTE: ModelFinder requires 15 MB RAM!
+ModelFinder will test up to 1232 protein models (sample size: 255 epsilon: 0.100) ...
+Akaike Information Criterion:           Q.PFAM+G4
+Corrected Akaike Information Criterion: Q.PFAM+G4
+Bayesian Information Criterion:         Q.PFAM+G4
+Best-fit model: Q.PFAM+G4 chosen according to BIC
+
+All model information printed to results/tfdC_ml.model.gz
+CPU time for ModelFinder: 264.599 seconds (0h:4m:24s)
+Wall-clock time for ModelFinder: 70.019 seconds (0h:1m:10s)
+Generating 1000 samples for ultrafast bootstrap (seed: 619726)...
+
+NOTE: 6 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -5995.583
+2. Current log-likelihood: -5993.558
+Optimal log-likelihood: -5993.524
+Gamma shape alpha: 1.017
+Parameters optimization took 2 rounds (0.852 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.125024 secs using 489.8% CPU
+Computing ML distances took 0.128249 sec (of wall-clock time) 0.631032 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.00721097 secs using 510% CPU
+Constructing RapidNJ tree: done in 0.044982 secs using 585.7% CPU
+Computing RapidNJ tree took 0.057250 sec (of wall-clock time) 0.314273 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -6012.097
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 1.001 second
+Computing log-likelihood of 98 initial trees ... 1.969 seconds
+Current best score: -5993.524
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -5993.523
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 4: -5992.831
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 9: -5991.591
+Iteration 10 / LogL: -5991.592 / Time: 0h:1m:17s
+Iteration 20 / LogL: -5997.499 / Time: 0h:1m:25s
+Finish initializing candidate tree set (20)
+Current best tree score: -5991.591 / CPU time: 13.905
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 30 / LogL: -5991.592 / Time: 0h:1m:30s (0h:0m:56s left)
+Iteration 40 / LogL: -5996.503 / Time: 0h:1m:36s (0h:0m:46s left)
+Iteration 50 / LogL: -5992.832 / Time: 0h:1m:42s (0h:0m:38s left)
+Log-likelihood cutoff on original alignment: -6031.498
+Iteration 60 / LogL: -5991.592 / Time: 0h:1m:47s (0h:0m:31s left)
+Iteration 70 / LogL: -5992.514 / Time: 0h:1m:52s (0h:0m:24s left)
+Iteration 80 / LogL: -5991.592 / Time: 0h:1m:57s (0h:0m:17s left)
+Iteration 90 / LogL: -6019.189 / Time: 0h:2m:2s (0h:0m:11s left)
+Iteration 100 / LogL: -5992.832 / Time: 0h:2m:7s (0h:0m:5s left)
+Log-likelihood cutoff on original alignment: -6032.228
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.999
+Iteration 110 / LogL: -5991.593 / Time: 0h:2m:13s (0h:0m:51s left)
+TREE SEARCH COMPLETED AFTER 110 ITERATIONS / Time: 0h:2m:13s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -5991.591
+Optimal log-likelihood: -5991.591
+Gamma shape alpha: 1.020
+Parameters optimization took 1 rounds (0.065 sec)
+BEST SCORE FOUND : -5991.591
+
+Testing tree branches by SH-like aLRT with 1000 replicates...
+0.176 sec.
+Creating bootstrap support values...
+Split supports printed to NEXUS file results/tfdC_ml.splits.nex
+Total tree length: 6.264
+
+Total number of iterations: 110
+CPU time used for tree search: 300.500 sec (0h:5m:0s)
+Wall-clock time used for tree search: 61.387 sec (0h:1m:1s)
+Total CPU time used: 574.861 sec (0h:9m:34s)
+Total wall-clock time used: 133.379 sec (0h:2m:13s)
+
+Computing bootstrap consensus tree...
+Reading input file results/tfdC_ml.splits.nex...
+39 taxa and 225 splits.
+Consensus tree written to results/tfdC_ml.contree
+Reading input trees file results/tfdC_ml.contree
+Log-likelihood of consensus tree: -5991.596
+
+Analysis results written to: 
+  IQ-TREE report:                results/tfdC_ml.iqtree
+  Maximum-likelihood tree:       results/tfdC_ml.treefile
+  Likelihood distances:          results/tfdC_ml.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          results/tfdC_ml.splits.nex
+  Consensus tree:                results/tfdC_ml.contree
+  Screen log file:               results/tfdC_ml.log
+
+Date and Time: Sat Dec 26 12:23:04 2026

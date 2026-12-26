@@ -1,0 +1,20 @@
+locus_tag,gene,cluster,início,fim,cadeia,produto (RefSeq),proteína,UniProt
+HS370_RS00115,tfdB,I,17688,19484,-,"2,4-dichlorophenol 6-monooxygenase",WP_011178382,P27138
+HS370_RS00120,tfdF,I,19829,20893,-,maleylacetate reductase,WP_011178383,P27137
+HS370_RS00125,tfdE,I,20890,21594,-,dienelactone hydrolase family protein,WP_011178384,P27136
+HS370_RS00130,tfdD,I,21669,22781,-,chloromuconate cycloisomerase,WP_011178385,P05404
+HS370_RS00135,tfdC,I,22778,23545,-,"chlorocatechol 1,2-dioxygenase",WP_011178386,P0A396
+HS370_RS00140,tfdT,regulador inativo,23741,24427,+,LysR family transcriptional regulator,WP_011178387,P42427
+HS370_RS00145,-,-,24460,25277,+,IS5-like element ISJp4 family transposase,WP_086004422,-
+HS370_RS00150,tfdK,transportador,25286,26668,-,MFS transporter,WP_011178389,Q46M63
+HS370_RS00155,tfdB-II,II,26765,28525,-,FAD-dependent oxidoreductase,WP_011178390,Q46M62
+HS370_RS00160,tfdF-II,II,28593,29672,-,maleylacetate reductase,WP_011178391,P94135
+HS370_RS00165,tfdE-II,II,29674,30381,-,dienelactone hydrolase family protein,WP_011178392,P94136
+HS370_RS00170,tfdC-II,II,30403,31164,-,"chlorocatechol 1,2-dioxygenase",WP_011178393,Q46M59
+HS370_RS00175,-,-,31209,32411,-,muconate cycloisomerase family protein,WP_011178394,-
+HS370_RS00180,tfdR,regulador,32523,33410,+,LysR substrate-binding domain-containing protein,WP_011178395,Q46M57
+HS370_RS00460,-,-,33379,34005,+,helix-turn-helix domain-containing protein,-,-
+HS370_RS00185,-,-,33982,34770,+,enoyl-CoA hydratase/isomerase family protein,WP_227978825,-
+HS370_RS00190,-,-,34798,35637,-,IclR family transcriptional regulator,WP_011178397,-
+HS370_RS00195,tfdS,regulador,35822,36709,-,LysR substrate-binding domain-containing protein,WP_011178398,Q46M54
+HS370_RS00200,tfdA,fora dos clusters,36915,37778,+,"alpha-ketoglutarate-dependent 2,4-dichlorophenoxyacetate dioxygenase",WP_011178399,P10088
