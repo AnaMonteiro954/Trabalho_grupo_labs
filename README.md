@@ -24,7 +24,6 @@ A bactéria *Cupriavidus pinatubonensis* JMP134 degrada o herbicida 2,4-D com en
 git clone https://github.com/AnaMonteiro954/Trabalho_grupo_labs.git
 cd Trabalho_grupo_labs
 conda env create -f environment.yml
-conda activate labs-tfd
 ```
 
 Abrir o notebook do gene, na pasta onde está, e correr todas as células por ordem.
